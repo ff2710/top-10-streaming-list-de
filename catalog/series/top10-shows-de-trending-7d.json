@@ -29,25 +29,18 @@
       "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
     },
     {
-      "id": "tmdb:103540",
-      "type": "series",
-      "name": "Percy Jackson: Die Serie",
-      "year": 2023,
-      "poster": "https://images.justwatch.com/poster/346660752/s592/Percy-Jackson-and-the-Olympians.jpg"
-    },
-    {
-      "id": "tmdb:62717",
-      "type": "series",
-      "name": "Jonathan Strange & Mr Norrell",
-      "year": 2015,
-      "poster": "https://images.justwatch.com/poster/355712488/s592/Jonathan-Strange-und-Mr-Norrell.jpg"
-    },
-    {
       "id": "tmdb:117488",
       "type": "series",
       "name": "Yellowjackets",
       "year": 2021,
       "poster": "https://images.justwatch.com/poster/259067422/s592/Yellowjackets.jpg"
+    },
+    {
+      "id": "tmdb:103540",
+      "type": "series",
+      "name": "Percy Jackson: Die Serie",
+      "year": 2023,
+      "poster": "https://images.justwatch.com/poster/346660752/s592/Percy-Jackson-and-the-Olympians.jpg"
     },
     {
       "id": "tmdb:84773",
@@ -64,11 +57,18 @@
       "poster": "https://images.justwatch.com/poster/355654334/s592/the-chosen-der-auserwaehlte.jpg"
     },
     {
-      "id": "tmdb:308007",
+      "id": "tmdb:4087",
       "type": "series",
-      "name": "The Altruists",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/357109853/s592/the-altruists.jpg"
+      "name": "Akte X: Die unheimlichen Fälle des FBI",
+      "year": 1993,
+      "poster": "https://images.justwatch.com/poster/342097814/s592/Akte-X-Die-unheimlichen-Faelle-des-FBI.jpg"
+    },
+    {
+      "id": "tmdb:259909",
+      "type": "series",
+      "name": "Dexter: Wiedererwachen",
+      "year": 2025,
+      "poster": "https://images.justwatch.com/poster/356418646/s592/dexter-resurrection.jpg"
     }
   ]
 }

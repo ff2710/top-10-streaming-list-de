@@ -1,13 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:1606527",
-      "type": "movie",
-      "name": "418",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/354594106/s592/418.jpg"
-    },
-    {
       "id": "tmdb:969681",
       "type": "movie",
       "name": "Spider-Man: Brand New Day",
@@ -15,32 +8,18 @@
       "poster": "https://images.justwatch.com/poster/355176085/s592/spider-man-4.jpg"
     },
     {
-      "id": "tmdb:1368337",
+      "id": "tmdb:1606527",
       "type": "movie",
-      "name": "Die Odyssee",
+      "name": "418",
       "year": 2026,
-      "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
-    },
-    {
-      "id": "tmdb:70160",
-      "type": "movie",
-      "name": "Die Tribute von Panem - The Hunger Games",
-      "year": 2012,
-      "poster": "https://images.justwatch.com/poster/178011393/s592/Die-Tribute-von-Panem-The-Hunger-Games.jpg"
-    },
-    {
-      "id": "tmdb:1283515",
-      "type": "movie",
-      "name": "Verity – Dunkle Geheimnisse",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/356319186/s592/verity.jpg"
+      "poster": "https://images.justwatch.com/poster/354594106/s592/418.jpg"
     },
     {
       "id": "tmdb:1458300",
       "type": "movie",
       "name": "The Mosquito Bowl",
       "year": 2026,
-      "poster": "https://images.justwatch.com/poster/354524787/s592/the-mosquito-bowl.jpg"
+      "poster": "https://images.justwatch.com/poster/358171710/s592/the-mosquito-bowl.jpg"
     },
     {
       "id": "tmdb:1611767",
@@ -48,6 +27,13 @@
       "name": "Clashing Through the Snow – Ein Weihnachts-Roadtrip",
       "year": 2026,
       "poster": "https://images.justwatch.com/poster/356845970/s592/clashing-through-the-snow.jpg"
+    },
+    {
+      "id": "tmdb:70160",
+      "type": "movie",
+      "name": "Die Tribute von Panem - The Hunger Games",
+      "year": 2012,
+      "poster": "https://images.justwatch.com/poster/178011393/s592/Die-Tribute-von-Panem-The-Hunger-Games.jpg"
     },
     {
       "id": "tmdb:610363",
@@ -69,6 +55,20 @@
       "name": "Gold: Gier hat eine neue Farbe",
       "year": 2016,
       "poster": "https://images.justwatch.com/poster/24087064/s592/Gold-2016.jpg"
+    },
+    {
+      "id": "tmdb:1368337",
+      "type": "movie",
+      "name": "Die Odyssee",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
+    },
+    {
+      "id": "tmdb:1290418",
+      "type": "movie",
+      "name": "The Cycle - Die Wiederkehr",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/353464933/s592/the-cycle-die-wiederkehr.jpg"
     }
   ]
 }
