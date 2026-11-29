@@ -8,13 +8,6 @@
       "poster": "https://images.justwatch.com/poster/355176085/s592/spider-man-4.jpg"
     },
     {
-      "id": "tmdb:1606527",
-      "type": "movie",
-      "name": "418",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/354594106/s592/418.jpg"
-    },
-    {
       "id": "tmdb:1458300",
       "type": "movie",
       "name": "The Mosquito Bowl",
@@ -50,18 +43,25 @@
       "poster": "https://images.justwatch.com/poster/257420275/s592/Promising-Young-Woman.jpg"
     },
     {
-      "id": "tmdb:334524",
+      "id": "tmdb:1241436",
       "type": "movie",
-      "name": "Gold: Gier hat eine neue Farbe",
-      "year": 2016,
-      "poster": "https://images.justwatch.com/poster/24087064/s592/Gold-2016.jpg"
+      "name": "Warfare",
+      "year": 2025,
+      "poster": "https://images.justwatch.com/poster/334656141/s592/warfare.jpg"
     },
     {
-      "id": "tmdb:1368337",
+      "id": "tmdb:1280115",
       "type": "movie",
-      "name": "Die Odyssee",
+      "name": "Warrior Kid",
       "year": 2026,
-      "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
+      "poster": "https://images.justwatch.com/poster/356325760/s592/way-of-the-warrior-kid.jpg"
+    },
+    {
+      "id": "tmdb:1606527",
+      "type": "movie",
+      "name": "418",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/354594106/s592/418.jpg"
     },
     {
       "id": "tmdb:1290418",
