@@ -22,11 +22,11 @@
       "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
     },
     {
-      "id": "tmdb:247718",
+      "id": "tmdb:326247",
       "type": "series",
-      "name": "MobLand: Familie bis aufs Blut",
-      "year": 2025,
-      "poster": "https://images.justwatch.com/poster/331097126/s592/mobland.jpg"
+      "name": "Fool Night",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/358356623/s592/fool-night.jpg"
     },
     {
       "id": "tmdb:84773",
@@ -43,18 +43,11 @@
       "poster": "https://images.justwatch.com/poster/259067422/s592/Yellowjackets.jpg"
     },
     {
-      "id": "tmdb:326247",
+      "id": "tmdb:247718",
       "type": "series",
-      "name": "Fool Night",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/354874732/s592/fool-night.jpg"
-    },
-    {
-      "id": "tmdb:4087",
-      "type": "series",
-      "name": "Akte X: Die unheimlichen Fälle des FBI",
-      "year": 1993,
-      "poster": "https://images.justwatch.com/poster/342097814/s592/Akte-X-Die-unheimlichen-Faelle-des-FBI.jpg"
+      "name": "MobLand: Familie bis aufs Blut",
+      "year": 2025,
+      "poster": "https://images.justwatch.com/poster/331097126/s592/mobland.jpg"
     },
     {
       "id": "tmdb:62425",
@@ -64,11 +57,18 @@
       "poster": "https://images.justwatch.com/poster/9357968/s592/Dark-Matter.jpg"
     },
     {
-      "id": "tmdb:85077",
+      "id": "tmdb:4087",
       "type": "series",
-      "name": "The Chosen - Der Auserwählte",
-      "year": 2019,
-      "poster": "https://images.justwatch.com/poster/355654334/s592/the-chosen-der-auserwaehlte.jpg"
+      "name": "Akte X: Die unheimlichen Fälle des FBI",
+      "year": 1993,
+      "poster": "https://images.justwatch.com/poster/342097814/s592/Akte-X-Die-unheimlichen-Faelle-des-FBI.jpg"
+    },
+    {
+      "id": "tmdb:204558",
+      "type": "series",
+      "name": "Die Wikinger",
+      "year": 2015,
+      "poster": "https://images.justwatch.com/poster/286015834/s592/die-wikinger-2015.jpg"
     }
   ]
 }
