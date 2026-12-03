@@ -2,7 +2,7 @@
   "id": "de.justwatch.top10-7days",
   "version": "1.0.0",
   "name": "JustWatch Top 10 Trending DE (7 Days)",
-  "description": "Auto-generated 2026-12-02T00:55:53.581Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
+  "description": "Auto-generated 2026-12-03T06:02:14.384Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
   "logo": "https://www.justwatch.com/appassets/img/logo/JustWatch-logo-large.webp",
   "resources": [
     "catalog"
@@ -29,13 +29,6 @@
           "poster": "https://images.justwatch.com/poster/355176085/s592/spider-man-4.jpg"
         },
         {
-          "id": "tmdb:1458300",
-          "type": "movie",
-          "name": "The Mosquito Bowl",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/358171710/s592/the-mosquito-bowl.jpg"
-        },
-        {
           "id": "tmdb:1241436",
           "type": "movie",
           "name": "Warfare",
@@ -50,11 +43,39 @@
           "poster": "https://images.justwatch.com/poster/356325760/s592/way-of-the-warrior-kid.jpg"
         },
         {
+          "id": "tmdb:1137888",
+          "type": "movie",
+          "name": "Geklaute Weihnachten",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/356486776/s592/the-man-with-the-bag.jpg"
+        },
+        {
           "id": "tmdb:1480665",
           "type": "movie",
           "name": "Quasimodo, die Seele von Paris",
           "year": 2026,
           "poster": "https://images.justwatch.com/poster/358257130/s592/the-hunchback-soul-of-paris.jpg"
+        },
+        {
+          "id": "tmdb:574475",
+          "type": "movie",
+          "name": "Final Destination 6: Bloodlines",
+          "year": 2025,
+          "poster": "https://images.justwatch.com/poster/340519784/s592/final-destination-6-bloodlines.jpg"
+        },
+        {
+          "id": "tmdb:1243741",
+          "type": "movie",
+          "name": "Ballistic",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/344440092/s592/ballistic-2026.jpg"
+        },
+        {
+          "id": "tmdb:484641",
+          "type": "movie",
+          "name": "Anna: Die Agentin",
+          "year": 2019,
+          "poster": "https://images.justwatch.com/poster/159190489/s592/Anna-2019.jpg"
         },
         {
           "id": "tmdb:1765072",
@@ -64,25 +85,11 @@
           "poster": "https://images.justwatch.com/poster/358271845/s592/you-can-see-everything.jpg"
         },
         {
-          "id": "tmdb:1290418",
+          "id": "tmdb:1458300",
           "type": "movie",
-          "name": "The Cycle - Die Wiederkehr",
+          "name": "The Mosquito Bowl",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/353464933/s592/the-cycle-die-wiederkehr.jpg"
-        },
-        {
-          "id": "tmdb:986088",
-          "type": "movie",
-          "name": "Control",
-          "year": 2022,
-          "poster": "https://images.justwatch.com/poster/300606508/s592/Control-2022.jpg"
-        },
-        {
-          "id": "tmdb:484641",
-          "type": "movie",
-          "name": "Anna: Die Agentin",
-          "year": 2019,
-          "poster": "https://images.justwatch.com/poster/159190489/s592/Anna-2019.jpg"
+          "poster": "https://images.justwatch.com/poster/358171710/s592/the-mosquito-bowl.jpg"
         }
       ]
     },
@@ -100,18 +107,18 @@
           "poster": "https://images.justwatch.com/poster/347616853/s592/blade-runner-2099.jpg"
         },
         {
+          "id": "tmdb:294607",
+          "type": "series",
+          "name": "Trinity",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/356696020/s592/trinity.jpg"
+        },
+        {
           "id": "tmdb:124364",
           "type": "series",
           "name": "From",
           "year": 2022,
           "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
-        },
-        {
-          "id": "tmdb:2985",
-          "type": "series",
-          "name": "Andromeda",
-          "year": 2000,
-          "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
         },
         {
           "id": "tmdb:326247",
@@ -135,13 +142,6 @@
           "poster": "https://images.justwatch.com/poster/259067422/s592/Yellowjackets.jpg"
         },
         {
-          "id": "tmdb:247718",
-          "type": "series",
-          "name": "MobLand: Familie bis aufs Blut",
-          "year": 2025,
-          "poster": "https://images.justwatch.com/poster/331097126/s592/mobland.jpg"
-        },
-        {
           "id": "tmdb:62425",
           "type": "series",
           "name": "Dark Matter",
@@ -149,18 +149,25 @@
           "poster": "https://images.justwatch.com/poster/9357968/s592/Dark-Matter.jpg"
         },
         {
-          "id": "tmdb:4087",
+          "id": "tmdb:2985",
           "type": "series",
-          "name": "Akte X: Die unheimlichen Fälle des FBI",
-          "year": 1993,
-          "poster": "https://images.justwatch.com/poster/342097814/s592/Akte-X-Die-unheimlichen-Faelle-des-FBI.jpg"
+          "name": "Andromeda",
+          "year": 2000,
+          "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
         },
         {
-          "id": "tmdb:204558",
+          "id": "tmdb:247718",
           "type": "series",
-          "name": "Die Wikinger",
-          "year": 2015,
-          "poster": "https://images.justwatch.com/poster/286015834/s592/die-wikinger-2015.jpg"
+          "name": "MobLand: Familie bis aufs Blut",
+          "year": 2025,
+          "poster": "https://images.justwatch.com/poster/331097126/s592/mobland.jpg"
+        },
+        {
+          "id": "tmdb:337600",
+          "type": "series",
+          "name": "Der Junge, der Milliarden gestohlen hat?",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/356245652/s592/the-boy-who-stole-billions.jpg"
         }
       ]
     }
@@ -170,31 +177,32 @@
     "adult": false
   },
   "_meta": {
-    "generatedAt": "2026-12-02T00:55:53.581Z",
+    "generatedAt": "2026-12-03T06:02:14.384Z",
     "source": "https://www.justwatch.com/de/streaming-charts",
     "country": "DE",
     "tmdbMovies": [
       "tmdb:969681",
-      "tmdb:1458300",
       "tmdb:1241436",
       "tmdb:1280115",
+      "tmdb:1137888",
       "tmdb:1480665",
+      "tmdb:574475",
+      "tmdb:1243741",
+      "tmdb:484641",
       "tmdb:1765072",
-      "tmdb:1290418",
-      "tmdb:986088",
-      "tmdb:484641"
+      "tmdb:1458300"
     ],
     "tmdbShows": [
       "tmdb:171802",
+      "tmdb:294607",
       "tmdb:124364",
-      "tmdb:2985",
       "tmdb:326247",
       "tmdb:84773",
       "tmdb:117488",
-      "tmdb:247718",
       "tmdb:62425",
-      "tmdb:4087",
-      "tmdb:204558"
+      "tmdb:2985",
+      "tmdb:247718",
+      "tmdb:337600"
     ]
   }
 }
