@@ -22,20 +22,6 @@
       "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
     },
     {
-      "id": "tmdb:84773",
-      "type": "series",
-      "name": "Der Herr der Ringe: Die Ringe der Macht",
-      "year": 2022,
-      "poster": "https://images.justwatch.com/poster/356559058/s592/The-Lord-of-the-Rings.jpg"
-    },
-    {
-      "id": "tmdb:326247",
-      "type": "series",
-      "name": "Fool Night",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/358356623/s592/fool-night.jpg"
-    },
-    {
       "id": "tmdb:62425",
       "type": "series",
       "name": "Dark Matter",
@@ -43,18 +29,18 @@
       "poster": "https://images.justwatch.com/poster/9357968/s592/Dark-Matter.jpg"
     },
     {
-      "id": "tmdb:117488",
+      "id": "tmdb:84773",
       "type": "series",
-      "name": "Yellowjackets",
-      "year": 2021,
-      "poster": "https://images.justwatch.com/poster/259067422/s592/Yellowjackets.jpg"
+      "name": "Der Herr der Ringe: Die Ringe der Macht",
+      "year": 2022,
+      "poster": "https://images.justwatch.com/poster/356559058/s592/The-Lord-of-the-Rings.jpg"
     },
     {
-      "id": "tmdb:247718",
+      "id": "tmdb:322640",
       "type": "series",
-      "name": "MobLand: Familie bis aufs Blut",
-      "year": 2025,
-      "poster": "https://images.justwatch.com/poster/331097126/s592/mobland.jpg"
+      "name": "Last Meals",
+      "year": 2022,
+      "poster": "https://images.justwatch.com/poster/320603021/s592/last-meals.jpg"
     },
     {
       "id": "tmdb:2985",
@@ -62,6 +48,20 @@
       "name": "Andromeda",
       "year": 2000,
       "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
+    },
+    {
+      "id": "tmdb:243360",
+      "type": "series",
+      "name": "Ludwig",
+      "year": 2024,
+      "poster": "https://images.justwatch.com/poster/335067612/s592/ludwig.jpg"
+    },
+    {
+      "id": "tmdb:288672",
+      "type": "series",
+      "name": "Stolz und Vorurteil",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/357265023/s592/pride-und-prejudice.jpg"
     }
   ]
 }
