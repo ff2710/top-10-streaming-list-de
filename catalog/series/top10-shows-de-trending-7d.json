@@ -8,11 +8,11 @@
       "poster": "https://images.justwatch.com/poster/356696020/s592/trinity.jpg"
     },
     {
-      "id": "tmdb:171802",
+      "id": "tmdb:157061",
       "type": "series",
-      "name": "Blade Runner 2099",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/347616853/s592/blade-runner-2099.jpg"
+      "name": "Die Stunde des Teufels",
+      "year": 2022,
+      "poster": "https://images.justwatch.com/poster/332558435/s592/The-Devils-Hour.jpg"
     },
     {
       "id": "tmdb:124364",
@@ -22,13 +22,6 @@
       "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
     },
     {
-      "id": "tmdb:62425",
-      "type": "series",
-      "name": "Dark Matter",
-      "year": 2015,
-      "poster": "https://images.justwatch.com/poster/9357968/s592/Dark-Matter.jpg"
-    },
-    {
       "id": "tmdb:84773",
       "type": "series",
       "name": "Der Herr der Ringe: Die Ringe der Macht",
@@ -36,11 +29,11 @@
       "poster": "https://images.justwatch.com/poster/356559058/s592/The-Lord-of-the-Rings.jpg"
     },
     {
-      "id": "tmdb:322640",
+      "id": "tmdb:288672",
       "type": "series",
-      "name": "Last Meals",
-      "year": 2022,
-      "poster": "https://images.justwatch.com/poster/320603021/s592/last-meals.jpg"
+      "name": "Stolz und Vorurteil",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/357265023/s592/pride-und-prejudice.jpg"
     },
     {
       "id": "tmdb:2985",
@@ -50,18 +43,25 @@
       "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
     },
     {
-      "id": "tmdb:243360",
+      "id": "tmdb:171802",
       "type": "series",
-      "name": "Ludwig",
-      "year": 2024,
-      "poster": "https://images.justwatch.com/poster/335067612/s592/ludwig.jpg"
+      "name": "Blade Runner 2099",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/347616853/s592/blade-runner-2099.jpg"
     },
     {
-      "id": "tmdb:288672",
+      "id": "tmdb:322640",
       "type": "series",
-      "name": "Stolz und Vorurteil",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/357265023/s592/pride-und-prejudice.jpg"
+      "name": "Last Meals",
+      "year": 2022,
+      "poster": "https://images.justwatch.com/poster/320603021/s592/last-meals.jpg"
+    },
+    {
+      "id": "tmdb:130853",
+      "type": "series",
+      "name": "Carl Hiaasen's Bad Monkey",
+      "year": 2024,
+      "poster": "https://images.justwatch.com/poster/358454557/s592/bad-monkey.jpg"
     }
   ]
 }
