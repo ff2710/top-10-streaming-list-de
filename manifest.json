@@ -2,7 +2,7 @@
   "id": "de.justwatch.top10-7days",
   "version": "1.0.0",
   "name": "JustWatch Top 10 Trending DE (7 Days)",
-  "description": "Auto-generated 2026-12-06T15:03:11.397Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
+  "description": "Auto-generated 2026-12-07T18:11:38.157Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
   "logo": "https://www.justwatch.com/appassets/img/logo/JustWatch-logo-large.webp",
   "resources": [
     "catalog"
@@ -50,11 +50,11 @@
           "poster": "https://images.justwatch.com/poster/358271845/s592/you-can-see-everything.jpg"
         },
         {
-          "id": "tmdb:969681",
+          "id": "tmdb:1402181",
           "type": "movie",
-          "name": "Spider-Man: Brand New Day",
+          "name": "Scene",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/355176085/s592/spider-man-4.jpg"
+          "poster": "https://images.justwatch.com/poster/347888402/s592/scene.jpg"
         },
         {
           "id": "tmdb:1243741",
@@ -64,11 +64,11 @@
           "poster": "https://images.justwatch.com/poster/358457702/s592/ballistic-2026.jpg"
         },
         {
-          "id": "tmdb:484641",
+          "id": "tmdb:1127767",
           "type": "movie",
-          "name": "Anna: Die Agentin",
-          "year": 2019,
-          "poster": "https://images.justwatch.com/poster/159190489/s592/Anna-2019.jpg"
+          "name": "Verbrechen ist Familiensache",
+          "year": 2025,
+          "poster": "https://images.justwatch.com/poster/331456527/s592/riff-raff.jpg"
         },
         {
           "id": "tmdb:335984",
@@ -78,18 +78,18 @@
           "poster": "https://images.justwatch.com/poster/8160492/s592/Blade-Runner-2049.jpg"
         },
         {
-          "id": "tmdb:1402181",
+          "id": "tmdb:1379537",
           "type": "movie",
-          "name": "Scene",
+          "name": "The Gallerist",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/347888402/s592/scene.jpg"
+          "poster": "https://images.justwatch.com/poster/358614023/s592/the-gallerist.jpg"
         },
         {
-          "id": "tmdb:1127767",
+          "id": "tmdb:986088",
           "type": "movie",
-          "name": "Verbrechen ist Familiensache",
-          "year": 2025,
-          "poster": "https://images.justwatch.com/poster/331456527/s592/riff-raff.jpg"
+          "name": "Control",
+          "year": 2022,
+          "poster": "https://images.justwatch.com/poster/300606508/s592/Control-2022.jpg"
         }
       ]
     },
@@ -114,20 +114,6 @@
           "poster": "https://images.justwatch.com/poster/332558435/s592/The-Devils-Hour.jpg"
         },
         {
-          "id": "tmdb:124364",
-          "type": "series",
-          "name": "From",
-          "year": 2022,
-          "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
-        },
-        {
-          "id": "tmdb:84773",
-          "type": "series",
-          "name": "Der Herr der Ringe: Die Ringe der Macht",
-          "year": 2022,
-          "poster": "https://images.justwatch.com/poster/356559058/s592/The-Lord-of-the-Rings.jpg"
-        },
-        {
           "id": "tmdb:288672",
           "type": "series",
           "name": "Stolz und Vorurteil",
@@ -142,11 +128,18 @@
           "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
         },
         {
-          "id": "tmdb:171802",
+          "id": "tmdb:124364",
           "type": "series",
-          "name": "Blade Runner 2099",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/347616853/s592/blade-runner-2099.jpg"
+          "name": "From",
+          "year": 2022,
+          "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
+        },
+        {
+          "id": "tmdb:130853",
+          "type": "series",
+          "name": "Carl Hiaasen's Bad Monkey",
+          "year": 2024,
+          "poster": "https://images.justwatch.com/poster/358454557/s592/bad-monkey.jpg"
         },
         {
           "id": "tmdb:322640",
@@ -156,11 +149,18 @@
           "poster": "https://images.justwatch.com/poster/320603021/s592/last-meals.jpg"
         },
         {
-          "id": "tmdb:130853",
+          "id": "tmdb:233732",
           "type": "series",
-          "name": "Carl Hiaasen's Bad Monkey",
-          "year": 2024,
-          "poster": "https://images.justwatch.com/poster/358454557/s592/bad-monkey.jpg"
+          "name": "All The Love Our Hearts Carry",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/358106046/s592/jo-bachay-hain-sang-samait-lo.jpg"
+        },
+        {
+          "id": "tmdb:84773",
+          "type": "series",
+          "name": "Der Herr der Ringe: Die Ringe der Macht",
+          "year": 2022,
+          "poster": "https://images.justwatch.com/poster/356559058/s592/The-Lord-of-the-Rings.jpg"
         }
       ]
     }
@@ -170,7 +170,7 @@
     "adult": false
   },
   "_meta": {
-    "generatedAt": "2026-12-06T15:03:11.397Z",
+    "generatedAt": "2026-12-07T18:11:38.157Z",
     "source": "https://www.justwatch.com/de/streaming-charts",
     "country": "DE",
     "tmdbMovies": [
@@ -178,23 +178,23 @@
       "tmdb:1384216",
       "tmdb:574475",
       "tmdb:1765072",
-      "tmdb:969681",
-      "tmdb:1243741",
-      "tmdb:484641",
-      "tmdb:335984",
       "tmdb:1402181",
-      "tmdb:1127767"
+      "tmdb:1243741",
+      "tmdb:1127767",
+      "tmdb:335984",
+      "tmdb:1379537",
+      "tmdb:986088"
     ],
     "tmdbShows": [
       "tmdb:294607",
       "tmdb:157061",
-      "tmdb:124364",
-      "tmdb:84773",
       "tmdb:288672",
       "tmdb:2985",
-      "tmdb:171802",
+      "tmdb:124364",
+      "tmdb:130853",
       "tmdb:322640",
-      "tmdb:130853"
+      "tmdb:233732",
+      "tmdb:84773"
     ]
   }
 }
