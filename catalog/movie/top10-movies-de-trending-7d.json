@@ -43,13 +43,6 @@
       "poster": "https://images.justwatch.com/poster/358614023/s592/the-gallerist.jpg"
     },
     {
-      "id": "tmdb:574475",
-      "type": "movie",
-      "name": "Final Destination 6: Bloodlines",
-      "year": 2025,
-      "poster": "https://images.justwatch.com/poster/340519784/s592/final-destination-6-bloodlines.jpg"
-    },
-    {
       "id": "tmdb:687163",
       "type": "movie",
       "name": "Der Astronaut – Project Hail Mary",
@@ -57,18 +50,25 @@
       "poster": "https://images.justwatch.com/poster/355132102/s592/der-astronaut.jpg"
     },
     {
-      "id": "tmdb:1649",
+      "id": "tmdb:407448",
       "type": "movie",
-      "name": "Bill & Ted's verrückte Reise in die Zukunft",
-      "year": 1991,
-      "poster": "https://images.justwatch.com/poster/61279204/s592/Bill-und-Teds-verrueckte-Reise-in-die-Zukunft.jpg"
+      "name": "Detroit",
+      "year": 2017,
+      "poster": "https://images.justwatch.com/poster/34041697/s592/Detroit.jpg"
     },
     {
-      "id": "tmdb:335984",
+      "id": "tmdb:1126336",
       "type": "movie",
-      "name": "Blade Runner 2049",
-      "year": 2017,
-      "poster": "https://images.justwatch.com/poster/8160492/s592/Blade-Runner-2049.jpg"
+      "name": "The Change",
+      "year": 2025,
+      "poster": "https://images.justwatch.com/poster/341602995/s592/anniversary.jpg"
+    },
+    {
+      "id": "tmdb:438631",
+      "type": "movie",
+      "name": "Dune",
+      "year": 2021,
+      "poster": "https://images.justwatch.com/poster/253886605/s592/Dune-2020.jpg"
     }
   ]
 }

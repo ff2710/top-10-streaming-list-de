@@ -22,18 +22,18 @@
       "poster": "https://images.justwatch.com/poster/357265023/s592/pride-und-prejudice.jpg"
     },
     {
-      "id": "tmdb:2985",
-      "type": "series",
-      "name": "Andromeda",
-      "year": 2000,
-      "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
-    },
-    {
       "id": "tmdb:258862",
       "type": "series",
       "name": "Das heilige Juwel",
       "year": 2026,
       "poster": "https://images.justwatch.com/poster/354888696/s592/sacred-jewel.jpg"
+    },
+    {
+      "id": "tmdb:2985",
+      "type": "series",
+      "name": "Andromeda",
+      "year": 2000,
+      "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
     },
     {
       "id": "tmdb:344741",
@@ -43,13 +43,6 @@
       "poster": "https://images.justwatch.com/poster/358106046/s592/jo-bachay-hain-sang-samait-lo.jpg"
     },
     {
-      "id": "tmdb:322640",
-      "type": "series",
-      "name": "Last Meals",
-      "year": 2022,
-      "poster": "https://images.justwatch.com/poster/320603021/s592/last-meals.jpg"
-    },
-    {
       "id": "tmdb:130853",
       "type": "series",
       "name": "Carl Hiaasen's Bad Monkey",
@@ -57,11 +50,18 @@
       "poster": "https://images.justwatch.com/poster/358454557/s592/bad-monkey.jpg"
     },
     {
-      "id": "tmdb:1274",
+      "id": "tmdb:124364",
       "type": "series",
-      "name": "Six Feet Under - Gestorben wird immer",
-      "year": 2001,
-      "poster": "https://images.justwatch.com/poster/322770006/s592/Six-Feet-Under.jpg"
+      "name": "From",
+      "year": 2022,
+      "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
+    },
+    {
+      "id": "tmdb:85077",
+      "type": "series",
+      "name": "The Chosen - Der Auserwählte",
+      "year": 2019,
+      "poster": "https://images.justwatch.com/poster/355654334/s592/the-chosen-der-auserwaehlte.jpg"
     }
   ]
 }
