@@ -1,18 +1,18 @@
 {
   "metas": [
     {
-      "id": "tmdb:294607",
-      "type": "series",
-      "name": "Trinity",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/356696020/s592/trinity.jpg"
-    },
-    {
       "id": "tmdb:157061",
       "type": "series",
       "name": "Die Stunde des Teufels",
       "year": 2022,
       "poster": "https://images.justwatch.com/poster/332558435/s592/The-Devils-Hour.jpg"
+    },
+    {
+      "id": "tmdb:294607",
+      "type": "series",
+      "name": "Trinity",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/356696020/s592/trinity.jpg"
     },
     {
       "id": "tmdb:288672",
@@ -29,11 +29,11 @@
       "poster": "https://images.justwatch.com/poster/354888696/s592/sacred-jewel.jpg"
     },
     {
-      "id": "tmdb:2985",
+      "id": "tmdb:85077",
       "type": "series",
-      "name": "Andromeda",
-      "year": 2000,
-      "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
+      "name": "The Chosen - Der Auserwählte",
+      "year": 2019,
+      "poster": "https://images.justwatch.com/poster/355654334/s592/the-chosen-der-auserwaehlte.jpg"
     },
     {
       "id": "tmdb:344741",
@@ -43,11 +43,11 @@
       "poster": "https://images.justwatch.com/poster/358106046/s592/jo-bachay-hain-sang-samait-lo.jpg"
     },
     {
-      "id": "tmdb:130853",
+      "id": "tmdb:2985",
       "type": "series",
-      "name": "Carl Hiaasen's Bad Monkey",
-      "year": 2024,
-      "poster": "https://images.justwatch.com/poster/358454557/s592/bad-monkey.jpg"
+      "name": "Andromeda",
+      "year": 2000,
+      "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
     },
     {
       "id": "tmdb:124364",
@@ -57,11 +57,18 @@
       "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
     },
     {
-      "id": "tmdb:85077",
+      "id": "tmdb:107113",
       "type": "series",
-      "name": "The Chosen - Der Auserwählte",
-      "year": 2019,
-      "poster": "https://images.justwatch.com/poster/355654334/s592/the-chosen-der-auserwaehlte.jpg"
+      "name": "Only Murders in the Building",
+      "year": 2021,
+      "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
+    },
+    {
+      "id": "tmdb:84773",
+      "type": "series",
+      "name": "Der Herr der Ringe: Die Ringe der Macht",
+      "year": 2022,
+      "poster": "https://images.justwatch.com/poster/356559058/s592/The-Lord-of-the-Rings.jpg"
     }
   ]
 }

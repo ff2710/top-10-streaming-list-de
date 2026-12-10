@@ -1,18 +1,18 @@
 {
   "metas": [
     {
-      "id": "tmdb:1137888",
-      "type": "movie",
-      "name": "Geklaute Weihnachten",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/356486776/s592/the-man-with-the-bag.jpg"
-    },
-    {
       "id": "tmdb:1384216",
       "type": "movie",
       "name": "Das Ende der Sterne",
       "year": 2026,
       "poster": "https://images.justwatch.com/poster/356318520/s592/the-dog-stars.jpg"
+    },
+    {
+      "id": "tmdb:1137888",
+      "type": "movie",
+      "name": "Geklaute Weihnachten",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/356486776/s592/the-man-with-the-bag.jpg"
     },
     {
       "id": "tmdb:1402181",
@@ -43,18 +43,18 @@
       "poster": "https://images.justwatch.com/poster/358614023/s592/the-gallerist.jpg"
     },
     {
-      "id": "tmdb:687163",
-      "type": "movie",
-      "name": "Der Astronaut – Project Hail Mary",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/355132102/s592/der-astronaut.jpg"
-    },
-    {
       "id": "tmdb:407448",
       "type": "movie",
       "name": "Detroit",
       "year": 2017,
       "poster": "https://images.justwatch.com/poster/34041697/s592/Detroit.jpg"
+    },
+    {
+      "id": "tmdb:687163",
+      "type": "movie",
+      "name": "Der Astronaut – Project Hail Mary",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/355132102/s592/der-astronaut.jpg"
     },
     {
       "id": "tmdb:1126336",
