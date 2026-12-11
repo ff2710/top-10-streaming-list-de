@@ -15,13 +15,6 @@
       "poster": "https://images.justwatch.com/poster/356696020/s592/trinity.jpg"
     },
     {
-      "id": "tmdb:288672",
-      "type": "series",
-      "name": "Stolz und Vorurteil",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/357265023/s592/pride-und-prejudice.jpg"
-    },
-    {
       "id": "tmdb:258862",
       "type": "series",
       "name": "Das heilige Juwel",
@@ -29,11 +22,25 @@
       "poster": "https://images.justwatch.com/poster/354888696/s592/sacred-jewel.jpg"
     },
     {
+      "id": "tmdb:338215",
+      "type": "series",
+      "name": "Der Aufruhr",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/357160280/s592/the-riot.jpg"
+    },
+    {
       "id": "tmdb:85077",
       "type": "series",
       "name": "The Chosen - Der Auserwählte",
       "year": 2019,
       "poster": "https://images.justwatch.com/poster/355654334/s592/the-chosen-der-auserwaehlte.jpg"
+    },
+    {
+      "id": "tmdb:107113",
+      "type": "series",
+      "name": "Only Murders in the Building",
+      "year": 2021,
+      "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
     },
     {
       "id": "tmdb:344741",
@@ -57,18 +64,11 @@
       "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
     },
     {
-      "id": "tmdb:107113",
+      "id": "tmdb:288672",
       "type": "series",
-      "name": "Only Murders in the Building",
-      "year": 2021,
-      "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
-    },
-    {
-      "id": "tmdb:84773",
-      "type": "series",
-      "name": "Der Herr der Ringe: Die Ringe der Macht",
-      "year": 2022,
-      "poster": "https://images.justwatch.com/poster/356559058/s592/The-Lord-of-the-Rings.jpg"
+      "name": "Stolz und Vorurteil",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/357265023/s592/pride-und-prejudice.jpg"
     }
   ]
 }
