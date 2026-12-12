@@ -8,46 +8,11 @@
       "poster": "https://images.justwatch.com/poster/347888402/s592/scene.jpg"
     },
     {
-      "id": "tmdb:1384216",
-      "type": "movie",
-      "name": "Das Ende der Sterne",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/356318520/s592/the-dog-stars.jpg"
-    },
-    {
-      "id": "tmdb:1137888",
-      "type": "movie",
-      "name": "Geklaute Weihnachten",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/356486776/s592/the-man-with-the-bag.jpg"
-    },
-    {
       "id": "tmdb:438631",
       "type": "movie",
       "name": "Dune",
       "year": 2021,
       "poster": "https://images.justwatch.com/poster/253886605/s592/Dune-2020.jpg"
-    },
-    {
-      "id": "tmdb:1379537",
-      "type": "movie",
-      "name": "The Gallerist",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/358614023/s592/the-gallerist.jpg"
-    },
-    {
-      "id": "tmdb:1765072",
-      "type": "movie",
-      "name": "You Can See Everything",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/358271845/s592/you-can-see-everything.jpg"
-    },
-    {
-      "id": "tmdb:407448",
-      "type": "movie",
-      "name": "Detroit",
-      "year": 2017,
-      "poster": "https://images.justwatch.com/poster/34041697/s592/Detroit.jpg"
     },
     {
       "id": "tmdb:693134",
@@ -57,11 +22,11 @@
       "poster": "https://images.justwatch.com/poster/335919365/s592/Dune-Part-Two.jpg"
     },
     {
-      "id": "tmdb:687163",
+      "id": "tmdb:1384216",
       "type": "movie",
-      "name": "Der Astronaut – Project Hail Mary",
+      "name": "Das Ende der Sterne",
       "year": 2026,
-      "poster": "https://images.justwatch.com/poster/355132102/s592/der-astronaut.jpg"
+      "poster": "https://images.justwatch.com/poster/356318520/s592/the-dog-stars.jpg"
     },
     {
       "id": "tmdb:1128547",
@@ -69,6 +34,41 @@
       "name": "Islands",
       "year": 2025,
       "poster": "https://images.justwatch.com/poster/327808295/s592/islands-2025.jpg"
+    },
+    {
+      "id": "tmdb:1137888",
+      "type": "movie",
+      "name": "Geklaute Weihnachten",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/356486776/s592/the-man-with-the-bag.jpg"
+    },
+    {
+      "id": "tmdb:407448",
+      "type": "movie",
+      "name": "Detroit",
+      "year": 2017,
+      "poster": "https://images.justwatch.com/poster/34041697/s592/Detroit.jpg"
+    },
+    {
+      "id": "tmdb:687163",
+      "type": "movie",
+      "name": "Der Astronaut – Project Hail Mary",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/355132102/s592/der-astronaut.jpg"
+    },
+    {
+      "id": "tmdb:1126336",
+      "type": "movie",
+      "name": "The Change",
+      "year": 2025,
+      "poster": "https://images.justwatch.com/poster/341602995/s592/anniversary.jpg"
+    },
+    {
+      "id": "tmdb:1368337",
+      "type": "movie",
+      "name": "Die Odyssee",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
     }
   ]
 }

@@ -8,11 +8,11 @@
       "poster": "https://images.justwatch.com/poster/332558435/s592/The-Devils-Hour.jpg"
     },
     {
-      "id": "tmdb:294607",
+      "id": "tmdb:338215",
       "type": "series",
-      "name": "Trinity",
+      "name": "Der Aufruhr",
       "year": 2026,
-      "poster": "https://images.justwatch.com/poster/356696020/s592/trinity.jpg"
+      "poster": "https://images.justwatch.com/poster/357160280/s592/the-riot.jpg"
     },
     {
       "id": "tmdb:258862",
@@ -22,18 +22,11 @@
       "poster": "https://images.justwatch.com/poster/354888696/s592/sacred-jewel.jpg"
     },
     {
-      "id": "tmdb:338215",
+      "id": "tmdb:294607",
       "type": "series",
-      "name": "Der Aufruhr",
+      "name": "Trinity",
       "year": 2026,
-      "poster": "https://images.justwatch.com/poster/357160280/s592/the-riot.jpg"
-    },
-    {
-      "id": "tmdb:85077",
-      "type": "series",
-      "name": "The Chosen - Der Auserwählte",
-      "year": 2019,
-      "poster": "https://images.justwatch.com/poster/355654334/s592/the-chosen-der-auserwaehlte.jpg"
+      "poster": "https://images.justwatch.com/poster/356696020/s592/trinity.jpg"
     },
     {
       "id": "tmdb:107113",
@@ -43,11 +36,11 @@
       "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
     },
     {
-      "id": "tmdb:344741",
+      "id": "tmdb:85077",
       "type": "series",
-      "name": "All The Love Our Hearts Carry",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/358106046/s592/jo-bachay-hain-sang-samait-lo.jpg"
+      "name": "The Chosen - Der Auserwählte",
+      "year": 2019,
+      "poster": "https://images.justwatch.com/poster/355654334/s592/the-chosen-der-auserwaehlte.jpg"
     },
     {
       "id": "tmdb:2985",
@@ -64,11 +57,18 @@
       "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
     },
     {
-      "id": "tmdb:288672",
+      "id": "tmdb:242953",
       "type": "series",
-      "name": "Stolz und Vorurteil",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/357265023/s592/pride-und-prejudice.jpg"
+      "name": "Sphinx",
+      "year": 2024,
+      "poster": "https://images.justwatch.com/poster/302837681/s592/sphinx.jpg"
+    },
+    {
+      "id": "tmdb:72748",
+      "type": "series",
+      "name": "Strike",
+      "year": 2017,
+      "poster": "https://images.justwatch.com/poster/342846578/s592/Strike.jpg"
     }
   ]
 }

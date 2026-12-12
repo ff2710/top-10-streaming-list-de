@@ -2,7 +2,7 @@
   "id": "de.justwatch.top10-7days",
   "version": "1.0.0",
   "name": "JustWatch Top 10 Trending DE (7 Days)",
-  "description": "Auto-generated 2026-12-11T22:45:05.301Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
+  "description": "Auto-generated 2026-12-12T21:26:11.344Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
   "logo": "https://www.justwatch.com/appassets/img/logo/JustWatch-logo-large.webp",
   "resources": [
     "catalog"
@@ -29,46 +29,11 @@
           "poster": "https://images.justwatch.com/poster/347888402/s592/scene.jpg"
         },
         {
-          "id": "tmdb:1384216",
-          "type": "movie",
-          "name": "Das Ende der Sterne",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/356318520/s592/the-dog-stars.jpg"
-        },
-        {
-          "id": "tmdb:1137888",
-          "type": "movie",
-          "name": "Geklaute Weihnachten",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/356486776/s592/the-man-with-the-bag.jpg"
-        },
-        {
           "id": "tmdb:438631",
           "type": "movie",
           "name": "Dune",
           "year": 2021,
           "poster": "https://images.justwatch.com/poster/253886605/s592/Dune-2020.jpg"
-        },
-        {
-          "id": "tmdb:1379537",
-          "type": "movie",
-          "name": "The Gallerist",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/358614023/s592/the-gallerist.jpg"
-        },
-        {
-          "id": "tmdb:1765072",
-          "type": "movie",
-          "name": "You Can See Everything",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/358271845/s592/you-can-see-everything.jpg"
-        },
-        {
-          "id": "tmdb:407448",
-          "type": "movie",
-          "name": "Detroit",
-          "year": 2017,
-          "poster": "https://images.justwatch.com/poster/34041697/s592/Detroit.jpg"
         },
         {
           "id": "tmdb:693134",
@@ -78,11 +43,11 @@
           "poster": "https://images.justwatch.com/poster/335919365/s592/Dune-Part-Two.jpg"
         },
         {
-          "id": "tmdb:687163",
+          "id": "tmdb:1384216",
           "type": "movie",
-          "name": "Der Astronaut – Project Hail Mary",
+          "name": "Das Ende der Sterne",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/355132102/s592/der-astronaut.jpg"
+          "poster": "https://images.justwatch.com/poster/356318520/s592/the-dog-stars.jpg"
         },
         {
           "id": "tmdb:1128547",
@@ -90,6 +55,41 @@
           "name": "Islands",
           "year": 2025,
           "poster": "https://images.justwatch.com/poster/327808295/s592/islands-2025.jpg"
+        },
+        {
+          "id": "tmdb:1137888",
+          "type": "movie",
+          "name": "Geklaute Weihnachten",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/356486776/s592/the-man-with-the-bag.jpg"
+        },
+        {
+          "id": "tmdb:407448",
+          "type": "movie",
+          "name": "Detroit",
+          "year": 2017,
+          "poster": "https://images.justwatch.com/poster/34041697/s592/Detroit.jpg"
+        },
+        {
+          "id": "tmdb:687163",
+          "type": "movie",
+          "name": "Der Astronaut – Project Hail Mary",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/355132102/s592/der-astronaut.jpg"
+        },
+        {
+          "id": "tmdb:1126336",
+          "type": "movie",
+          "name": "The Change",
+          "year": 2025,
+          "poster": "https://images.justwatch.com/poster/341602995/s592/anniversary.jpg"
+        },
+        {
+          "id": "tmdb:1368337",
+          "type": "movie",
+          "name": "Die Odyssee",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
         }
       ]
     },
@@ -107,11 +107,11 @@
           "poster": "https://images.justwatch.com/poster/332558435/s592/The-Devils-Hour.jpg"
         },
         {
-          "id": "tmdb:294607",
+          "id": "tmdb:338215",
           "type": "series",
-          "name": "Trinity",
+          "name": "Der Aufruhr",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/356696020/s592/trinity.jpg"
+          "poster": "https://images.justwatch.com/poster/357160280/s592/the-riot.jpg"
         },
         {
           "id": "tmdb:258862",
@@ -121,18 +121,11 @@
           "poster": "https://images.justwatch.com/poster/354888696/s592/sacred-jewel.jpg"
         },
         {
-          "id": "tmdb:338215",
+          "id": "tmdb:294607",
           "type": "series",
-          "name": "Der Aufruhr",
+          "name": "Trinity",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/357160280/s592/the-riot.jpg"
-        },
-        {
-          "id": "tmdb:85077",
-          "type": "series",
-          "name": "The Chosen - Der Auserwählte",
-          "year": 2019,
-          "poster": "https://images.justwatch.com/poster/355654334/s592/the-chosen-der-auserwaehlte.jpg"
+          "poster": "https://images.justwatch.com/poster/356696020/s592/trinity.jpg"
         },
         {
           "id": "tmdb:107113",
@@ -142,11 +135,11 @@
           "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
         },
         {
-          "id": "tmdb:344741",
+          "id": "tmdb:85077",
           "type": "series",
-          "name": "All The Love Our Hearts Carry",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/358106046/s592/jo-bachay-hain-sang-samait-lo.jpg"
+          "name": "The Chosen - Der Auserwählte",
+          "year": 2019,
+          "poster": "https://images.justwatch.com/poster/355654334/s592/the-chosen-der-auserwaehlte.jpg"
         },
         {
           "id": "tmdb:2985",
@@ -163,11 +156,18 @@
           "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
         },
         {
-          "id": "tmdb:288672",
+          "id": "tmdb:242953",
           "type": "series",
-          "name": "Stolz und Vorurteil",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/357265023/s592/pride-und-prejudice.jpg"
+          "name": "Sphinx",
+          "year": 2024,
+          "poster": "https://images.justwatch.com/poster/302837681/s592/sphinx.jpg"
+        },
+        {
+          "id": "tmdb:72748",
+          "type": "series",
+          "name": "Strike",
+          "year": 2017,
+          "poster": "https://images.justwatch.com/poster/342846578/s592/Strike.jpg"
         }
       ]
     }
@@ -177,32 +177,32 @@
     "adult": false
   },
   "_meta": {
-    "generatedAt": "2026-12-11T22:45:05.301Z",
+    "generatedAt": "2026-12-12T21:26:11.344Z",
     "source": "https://www.justwatch.com/de/streaming-charts",
     "country": "DE",
     "tmdbMovies": [
       "tmdb:1402181",
-      "tmdb:1384216",
-      "tmdb:1137888",
       "tmdb:438631",
-      "tmdb:1379537",
-      "tmdb:1765072",
-      "tmdb:407448",
       "tmdb:693134",
+      "tmdb:1384216",
+      "tmdb:1128547",
+      "tmdb:1137888",
+      "tmdb:407448",
       "tmdb:687163",
-      "tmdb:1128547"
+      "tmdb:1126336",
+      "tmdb:1368337"
     ],
     "tmdbShows": [
       "tmdb:157061",
-      "tmdb:294607",
-      "tmdb:258862",
       "tmdb:338215",
-      "tmdb:85077",
+      "tmdb:258862",
+      "tmdb:294607",
       "tmdb:107113",
-      "tmdb:344741",
+      "tmdb:85077",
       "tmdb:2985",
       "tmdb:124364",
-      "tmdb:288672"
+      "tmdb:242953",
+      "tmdb:72748"
     ]
   }
 }
