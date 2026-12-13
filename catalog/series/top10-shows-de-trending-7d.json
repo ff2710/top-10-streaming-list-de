@@ -1,18 +1,18 @@
 {
   "metas": [
     {
-      "id": "tmdb:157061",
-      "type": "series",
-      "name": "Die Stunde des Teufels",
-      "year": 2022,
-      "poster": "https://images.justwatch.com/poster/332558435/s592/The-Devils-Hour.jpg"
-    },
-    {
       "id": "tmdb:338215",
       "type": "series",
       "name": "Der Aufruhr",
       "year": 2026,
       "poster": "https://images.justwatch.com/poster/357160280/s592/the-riot.jpg"
+    },
+    {
+      "id": "tmdb:107113",
+      "type": "series",
+      "name": "Only Murders in the Building",
+      "year": 2021,
+      "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
     },
     {
       "id": "tmdb:258862",
@@ -22,18 +22,11 @@
       "poster": "https://images.justwatch.com/poster/354888696/s592/sacred-jewel.jpg"
     },
     {
-      "id": "tmdb:294607",
+      "id": "tmdb:124364",
       "type": "series",
-      "name": "Trinity",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/356696020/s592/trinity.jpg"
-    },
-    {
-      "id": "tmdb:107113",
-      "type": "series",
-      "name": "Only Murders in the Building",
-      "year": 2021,
-      "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
+      "name": "From",
+      "year": 2022,
+      "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
     },
     {
       "id": "tmdb:85077",
@@ -50,18 +43,25 @@
       "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
     },
     {
-      "id": "tmdb:124364",
-      "type": "series",
-      "name": "From",
-      "year": 2022,
-      "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
-    },
-    {
       "id": "tmdb:242953",
       "type": "series",
       "name": "Sphinx",
       "year": 2024,
       "poster": "https://images.justwatch.com/poster/302837681/s592/sphinx.jpg"
+    },
+    {
+      "id": "tmdb:64122",
+      "type": "series",
+      "name": "The Shannara Chronicles",
+      "year": 2016,
+      "poster": "https://images.justwatch.com/poster/306325090/s592/The-Shannara-Chronicles.jpg"
+    },
+    {
+      "id": "tmdb:270596",
+      "type": "series",
+      "name": "The Murder of JonBenét Ramsey",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/358413307/s592/the-murder-of-jonbenet-ramsey.jpg"
     },
     {
       "id": "tmdb:72748",
