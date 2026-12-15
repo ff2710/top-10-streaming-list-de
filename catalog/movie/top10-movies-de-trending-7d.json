@@ -15,13 +15,6 @@
       "poster": "https://images.justwatch.com/poster/335919365/s592/Dune-Part-Two.jpg"
     },
     {
-      "id": "tmdb:1402181",
-      "type": "movie",
-      "name": "Scene",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/347888402/s592/scene.jpg"
-    },
-    {
       "id": "tmdb:1515392",
       "type": "movie",
       "name": "Bad Day",
@@ -36,11 +29,11 @@
       "poster": "https://images.justwatch.com/poster/327808295/s592/islands-2025.jpg"
     },
     {
-      "id": "tmdb:1384216",
+      "id": "tmdb:1205656",
       "type": "movie",
-      "name": "Das Ende der Sterne",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/356318520/s592/the-dog-stars.jpg"
+      "name": "Hallow Road",
+      "year": 2025,
+      "poster": "https://images.justwatch.com/poster/331684818/s592/hallow-road.jpg"
     },
     {
       "id": "tmdb:287903",
@@ -50,13 +43,6 @@
       "poster": "https://images.justwatch.com/poster/8642669/s592/Krampus.jpg"
     },
     {
-      "id": "tmdb:1126336",
-      "type": "movie",
-      "name": "The Change",
-      "year": 2025,
-      "poster": "https://images.justwatch.com/poster/341602995/s592/anniversary.jpg"
-    },
-    {
       "id": "tmdb:1368337",
       "type": "movie",
       "name": "Die Odyssee",
@@ -64,11 +50,25 @@
       "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
     },
     {
+      "id": "tmdb:1126336",
+      "type": "movie",
+      "name": "The Change",
+      "year": 2025,
+      "poster": "https://images.justwatch.com/poster/341602995/s592/anniversary.jpg"
+    },
+    {
       "id": "tmdb:1625106",
       "type": "movie",
       "name": "Permafrost",
       "year": 2026,
       "poster": "https://images.justwatch.com/poster/359180176/s592/permafrost-2026.jpg"
+    },
+    {
+      "id": "tmdb:1384216",
+      "type": "movie",
+      "name": "Das Ende der Sterne",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/356318520/s592/the-dog-stars.jpg"
     }
   ]
 }

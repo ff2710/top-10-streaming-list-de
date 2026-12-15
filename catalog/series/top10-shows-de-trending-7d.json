@@ -5,49 +5,7 @@
       "type": "series",
       "name": "Der Aufruhr",
       "year": 2026,
-      "poster": "https://images.justwatch.com/poster/357160280/s592/the-riot.jpg"
-    },
-    {
-      "id": "tmdb:107113",
-      "type": "series",
-      "name": "Only Murders in the Building",
-      "year": 2021,
-      "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
-    },
-    {
-      "id": "tmdb:258862",
-      "type": "series",
-      "name": "Das heilige Juwel",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/354888696/s592/sacred-jewel.jpg"
-    },
-    {
-      "id": "tmdb:124364",
-      "type": "series",
-      "name": "From",
-      "year": 2022,
-      "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
-    },
-    {
-      "id": "tmdb:85077",
-      "type": "series",
-      "name": "The Chosen - Der Auserwählte",
-      "year": 2019,
-      "poster": "https://images.justwatch.com/poster/355654334/s592/the-chosen-der-auserwaehlte.jpg"
-    },
-    {
-      "id": "tmdb:2985",
-      "type": "series",
-      "name": "Andromeda",
-      "year": 2000,
-      "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
-    },
-    {
-      "id": "tmdb:242953",
-      "type": "series",
-      "name": "Sphinx",
-      "year": 2024,
-      "poster": "https://images.justwatch.com/poster/302837681/s592/sphinx.jpg"
+      "poster": "https://images.justwatch.com/poster/359247117/s592/the-riot.jpg"
     },
     {
       "id": "tmdb:64122",
@@ -57,18 +15,60 @@
       "poster": "https://images.justwatch.com/poster/306325090/s592/The-Shannara-Chronicles.jpg"
     },
     {
+      "id": "tmdb:124364",
+      "type": "series",
+      "name": "From",
+      "year": 2022,
+      "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
+    },
+    {
+      "id": "tmdb:107113",
+      "type": "series",
+      "name": "Only Murders in the Building",
+      "year": 2021,
+      "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
+    },
+    {
       "id": "tmdb:270596",
       "type": "series",
       "name": "The Murder of JonBenét Ramsey",
       "year": 2026,
-      "poster": "https://images.justwatch.com/poster/358413307/s592/the-murder-of-jonbenet-ramsey.jpg"
+      "poster": "https://images.justwatch.com/poster/359247135/s592/the-murder-of-jonbenet-ramsey.jpg"
     },
     {
-      "id": "tmdb:72748",
+      "id": "tmdb:2985",
       "type": "series",
-      "name": "Strike",
-      "year": 2017,
-      "poster": "https://images.justwatch.com/poster/342846578/s592/Strike.jpg"
+      "name": "Andromeda",
+      "year": 2000,
+      "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
+    },
+    {
+      "id": "tmdb:85077",
+      "type": "series",
+      "name": "The Chosen - Der Auserwählte",
+      "year": 2019,
+      "poster": "https://images.justwatch.com/poster/355654334/s592/the-chosen-der-auserwaehlte.jpg"
+    },
+    {
+      "id": "tmdb:242953",
+      "type": "series",
+      "name": "Sphinx",
+      "year": 2024,
+      "poster": "https://images.justwatch.com/poster/302837681/s592/sphinx.jpg"
+    },
+    {
+      "id": "tmdb:250670",
+      "type": "series",
+      "name": "Maxton Hall – Die Welt zwischen uns",
+      "year": 2024,
+      "poster": "https://images.justwatch.com/poster/358543582/s592/maxton-hall-die-welt-zwischen-uns.jpg"
+    },
+    {
+      "id": "tmdb:292741",
+      "type": "series",
+      "name": "Nocturne",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/355257001/s592/lazarus.jpg"
     }
   ]
 }
