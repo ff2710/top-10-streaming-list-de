@@ -2,7 +2,7 @@
   "id": "de.justwatch.top10-7days",
   "version": "1.0.0",
   "name": "JustWatch Top 10 Trending DE (7 Days)",
-  "description": "Auto-generated 2026-12-15T00:13:21.189Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
+  "description": "Auto-generated 2026-12-16T16:37:03.148Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
   "logo": "https://www.justwatch.com/appassets/img/logo/JustWatch-logo-large.webp",
   "resources": [
     "catalog"
@@ -22,6 +22,13 @@
       "extra": [],
       "items": [
         {
+          "id": "tmdb:1515392",
+          "type": "movie",
+          "name": "Bad Day",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/349104755/s592/bad-day-2026.jpg"
+        },
+        {
           "id": "tmdb:438631",
           "type": "movie",
           "name": "Dune",
@@ -34,20 +41,6 @@
           "name": "Dune: Part Two",
           "year": 2024,
           "poster": "https://images.justwatch.com/poster/335919365/s592/Dune-Part-Two.jpg"
-        },
-        {
-          "id": "tmdb:1515392",
-          "type": "movie",
-          "name": "Bad Day",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/349104755/s592/bad-day-2026.jpg"
-        },
-        {
-          "id": "tmdb:1128547",
-          "type": "movie",
-          "name": "Islands",
-          "year": 2025,
-          "poster": "https://images.justwatch.com/poster/327808295/s592/islands-2025.jpg"
         },
         {
           "id": "tmdb:1205656",
@@ -64,20 +57,6 @@
           "poster": "https://images.justwatch.com/poster/8642669/s592/Krampus.jpg"
         },
         {
-          "id": "tmdb:1368337",
-          "type": "movie",
-          "name": "Die Odyssee",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
-        },
-        {
-          "id": "tmdb:1126336",
-          "type": "movie",
-          "name": "The Change",
-          "year": 2025,
-          "poster": "https://images.justwatch.com/poster/341602995/s592/anniversary.jpg"
-        },
-        {
           "id": "tmdb:1625106",
           "type": "movie",
           "name": "Permafrost",
@@ -85,11 +64,32 @@
           "poster": "https://images.justwatch.com/poster/359180176/s592/permafrost-2026.jpg"
         },
         {
-          "id": "tmdb:1384216",
+          "id": "tmdb:1368337",
           "type": "movie",
-          "name": "Das Ende der Sterne",
+          "name": "Die Odyssee",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/356318520/s592/the-dog-stars.jpg"
+          "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
+        },
+        {
+          "id": "tmdb:1623160",
+          "type": "movie",
+          "name": "Im Namen der Anderen",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/359186133/s592/proxies.jpg"
+        },
+        {
+          "id": "tmdb:969681",
+          "type": "movie",
+          "name": "Spider-Man: Brand New Day",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/355176085/s592/spider-man-4.jpg"
+        },
+        {
+          "id": "tmdb:950237",
+          "type": "movie",
+          "name": "The 90s Club",
+          "year": 2022,
+          "poster": "https://images.justwatch.com/poster/354611712/s592/the-90s-club.jpg"
         }
       ]
     },
@@ -107,6 +107,13 @@
           "poster": "https://images.justwatch.com/poster/359247117/s592/the-riot.jpg"
         },
         {
+          "id": "tmdb:2566",
+          "type": "series",
+          "name": "Dead Like Me - So gut wie tot",
+          "year": 2003,
+          "poster": "https://images.justwatch.com/poster/354587758/s592/Dead-Like-Me.jpg"
+        },
+        {
           "id": "tmdb:64122",
           "type": "series",
           "name": "The Shannara Chronicles",
@@ -119,13 +126,6 @@
           "name": "From",
           "year": 2022,
           "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
-        },
-        {
-          "id": "tmdb:107113",
-          "type": "series",
-          "name": "Only Murders in the Building",
-          "year": 2021,
-          "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
         },
         {
           "id": "tmdb:270596",
@@ -142,18 +142,18 @@
           "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
         },
         {
-          "id": "tmdb:85077",
-          "type": "series",
-          "name": "The Chosen - Der Auserwählte",
-          "year": 2019,
-          "poster": "https://images.justwatch.com/poster/355654334/s592/the-chosen-der-auserwaehlte.jpg"
-        },
-        {
           "id": "tmdb:242953",
           "type": "series",
           "name": "Sphinx",
           "year": 2024,
           "poster": "https://images.justwatch.com/poster/302837681/s592/sphinx.jpg"
+        },
+        {
+          "id": "tmdb:107113",
+          "type": "series",
+          "name": "Only Murders in the Building",
+          "year": 2021,
+          "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
         },
         {
           "id": "tmdb:250670",
@@ -177,30 +177,30 @@
     "adult": false
   },
   "_meta": {
-    "generatedAt": "2026-12-15T00:13:21.189Z",
+    "generatedAt": "2026-12-16T16:37:03.148Z",
     "source": "https://www.justwatch.com/de/streaming-charts",
     "country": "DE",
     "tmdbMovies": [
+      "tmdb:1515392",
       "tmdb:438631",
       "tmdb:693134",
-      "tmdb:1515392",
-      "tmdb:1128547",
       "tmdb:1205656",
       "tmdb:287903",
-      "tmdb:1368337",
-      "tmdb:1126336",
       "tmdb:1625106",
-      "tmdb:1384216"
+      "tmdb:1368337",
+      "tmdb:1623160",
+      "tmdb:969681",
+      "tmdb:950237"
     ],
     "tmdbShows": [
       "tmdb:338215",
+      "tmdb:2566",
       "tmdb:64122",
       "tmdb:124364",
-      "tmdb:107113",
       "tmdb:270596",
       "tmdb:2985",
-      "tmdb:85077",
       "tmdb:242953",
+      "tmdb:107113",
       "tmdb:250670",
       "tmdb:292741"
     ]

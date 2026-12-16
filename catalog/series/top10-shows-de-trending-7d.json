@@ -8,6 +8,13 @@
       "poster": "https://images.justwatch.com/poster/359247117/s592/the-riot.jpg"
     },
     {
+      "id": "tmdb:2566",
+      "type": "series",
+      "name": "Dead Like Me - So gut wie tot",
+      "year": 2003,
+      "poster": "https://images.justwatch.com/poster/354587758/s592/Dead-Like-Me.jpg"
+    },
+    {
       "id": "tmdb:64122",
       "type": "series",
       "name": "The Shannara Chronicles",
@@ -20,13 +27,6 @@
       "name": "From",
       "year": 2022,
       "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
-    },
-    {
-      "id": "tmdb:107113",
-      "type": "series",
-      "name": "Only Murders in the Building",
-      "year": 2021,
-      "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
     },
     {
       "id": "tmdb:270596",
@@ -43,18 +43,18 @@
       "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
     },
     {
-      "id": "tmdb:85077",
-      "type": "series",
-      "name": "The Chosen - Der Auserwählte",
-      "year": 2019,
-      "poster": "https://images.justwatch.com/poster/355654334/s592/the-chosen-der-auserwaehlte.jpg"
-    },
-    {
       "id": "tmdb:242953",
       "type": "series",
       "name": "Sphinx",
       "year": 2024,
       "poster": "https://images.justwatch.com/poster/302837681/s592/sphinx.jpg"
+    },
+    {
+      "id": "tmdb:107113",
+      "type": "series",
+      "name": "Only Murders in the Building",
+      "year": 2021,
+      "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
     },
     {
       "id": "tmdb:250670",
