@@ -1,13 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:338215",
-      "type": "series",
-      "name": "Der Aufruhr",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/359247117/s592/the-riot.jpg"
-    },
-    {
       "id": "tmdb:2566",
       "type": "series",
       "name": "Dead Like Me - So gut wie tot",
@@ -22,11 +15,11 @@
       "poster": "https://images.justwatch.com/poster/306325090/s592/The-Shannara-Chronicles.jpg"
     },
     {
-      "id": "tmdb:124364",
+      "id": "tmdb:338215",
       "type": "series",
-      "name": "From",
-      "year": 2022,
-      "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
+      "name": "Der Aufruhr",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/359247117/s592/the-riot.jpg"
     },
     {
       "id": "tmdb:270596",
@@ -34,6 +27,13 @@
       "name": "The Murder of JonBenét Ramsey",
       "year": 2026,
       "poster": "https://images.justwatch.com/poster/359247135/s592/the-murder-of-jonbenet-ramsey.jpg"
+    },
+    {
+      "id": "tmdb:124364",
+      "type": "series",
+      "name": "From",
+      "year": 2022,
+      "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
     },
     {
       "id": "tmdb:2985",
@@ -50,25 +50,25 @@
       "poster": "https://images.justwatch.com/poster/302837681/s592/sphinx.jpg"
     },
     {
-      "id": "tmdb:107113",
-      "type": "series",
-      "name": "Only Murders in the Building",
-      "year": 2021,
-      "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
-    },
-    {
-      "id": "tmdb:250670",
-      "type": "series",
-      "name": "Maxton Hall – Die Welt zwischen uns",
-      "year": 2024,
-      "poster": "https://images.justwatch.com/poster/358543582/s592/maxton-hall-die-welt-zwischen-uns.jpg"
-    },
-    {
       "id": "tmdb:292741",
       "type": "series",
       "name": "Nocturne",
       "year": 2026,
       "poster": "https://images.justwatch.com/poster/355257001/s592/lazarus.jpg"
+    },
+    {
+      "id": "tmdb:103540",
+      "type": "series",
+      "name": "Percy Jackson: Die Serie",
+      "year": 2023,
+      "poster": "https://images.justwatch.com/poster/346660752/s592/Percy-Jackson-and-the-Olympians.jpg"
+    },
+    {
+      "id": "tmdb:84773",
+      "type": "series",
+      "name": "Der Herr der Ringe: Die Ringe der Macht",
+      "year": 2022,
+      "poster": "https://images.justwatch.com/poster/356559058/s592/The-Lord-of-the-Rings.jpg"
     }
   ]
 }

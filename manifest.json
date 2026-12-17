@@ -2,7 +2,7 @@
   "id": "de.justwatch.top10-7days",
   "version": "1.0.0",
   "name": "JustWatch Top 10 Trending DE (7 Days)",
-  "description": "Auto-generated 2026-12-16T16:37:03.148Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
+  "description": "Auto-generated 2026-12-17T12:14:15.187Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
   "logo": "https://www.justwatch.com/appassets/img/logo/JustWatch-logo-large.webp",
   "resources": [
     "catalog"
@@ -57,11 +57,25 @@
           "poster": "https://images.justwatch.com/poster/8642669/s592/Krampus.jpg"
         },
         {
+          "id": "tmdb:1623160",
+          "type": "movie",
+          "name": "Im Namen der Anderen",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/359186133/s592/proxies.jpg"
+        },
+        {
           "id": "tmdb:1625106",
           "type": "movie",
           "name": "Permafrost",
           "year": 2026,
           "poster": "https://images.justwatch.com/poster/359180176/s592/permafrost-2026.jpg"
+        },
+        {
+          "id": "tmdb:1228834",
+          "type": "movie",
+          "name": "The Fix",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/347492077/s592/the-fix-2026.jpg"
         },
         {
           "id": "tmdb:1368337",
@@ -71,25 +85,11 @@
           "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
         },
         {
-          "id": "tmdb:1623160",
+          "id": "tmdb:961484",
           "type": "movie",
-          "name": "Im Namen der Anderen",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/359186133/s592/proxies.jpg"
-        },
-        {
-          "id": "tmdb:969681",
-          "type": "movie",
-          "name": "Spider-Man: Brand New Day",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/355176085/s592/spider-man-4.jpg"
-        },
-        {
-          "id": "tmdb:950237",
-          "type": "movie",
-          "name": "The 90s Club",
+          "name": "Chase - Nichts hält ihn auf",
           "year": 2022,
-          "poster": "https://images.justwatch.com/poster/354611712/s592/the-90s-club.jpg"
+          "poster": "https://images.justwatch.com/poster/302405406/s592/Chase-2022.jpg"
         }
       ]
     },
@@ -99,13 +99,6 @@
       "name": "Top 10 Trending Shows DE (7 Days)",
       "extra": [],
       "items": [
-        {
-          "id": "tmdb:338215",
-          "type": "series",
-          "name": "Der Aufruhr",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/359247117/s592/the-riot.jpg"
-        },
         {
           "id": "tmdb:2566",
           "type": "series",
@@ -121,11 +114,11 @@
           "poster": "https://images.justwatch.com/poster/306325090/s592/The-Shannara-Chronicles.jpg"
         },
         {
-          "id": "tmdb:124364",
+          "id": "tmdb:338215",
           "type": "series",
-          "name": "From",
-          "year": 2022,
-          "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
+          "name": "Der Aufruhr",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/359247117/s592/the-riot.jpg"
         },
         {
           "id": "tmdb:270596",
@@ -133,6 +126,13 @@
           "name": "The Murder of JonBenét Ramsey",
           "year": 2026,
           "poster": "https://images.justwatch.com/poster/359247135/s592/the-murder-of-jonbenet-ramsey.jpg"
+        },
+        {
+          "id": "tmdb:124364",
+          "type": "series",
+          "name": "From",
+          "year": 2022,
+          "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
         },
         {
           "id": "tmdb:2985",
@@ -149,25 +149,25 @@
           "poster": "https://images.justwatch.com/poster/302837681/s592/sphinx.jpg"
         },
         {
-          "id": "tmdb:107113",
-          "type": "series",
-          "name": "Only Murders in the Building",
-          "year": 2021,
-          "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
-        },
-        {
-          "id": "tmdb:250670",
-          "type": "series",
-          "name": "Maxton Hall – Die Welt zwischen uns",
-          "year": 2024,
-          "poster": "https://images.justwatch.com/poster/358543582/s592/maxton-hall-die-welt-zwischen-uns.jpg"
-        },
-        {
           "id": "tmdb:292741",
           "type": "series",
           "name": "Nocturne",
           "year": 2026,
           "poster": "https://images.justwatch.com/poster/355257001/s592/lazarus.jpg"
+        },
+        {
+          "id": "tmdb:103540",
+          "type": "series",
+          "name": "Percy Jackson: Die Serie",
+          "year": 2023,
+          "poster": "https://images.justwatch.com/poster/346660752/s592/Percy-Jackson-and-the-Olympians.jpg"
+        },
+        {
+          "id": "tmdb:84773",
+          "type": "series",
+          "name": "Der Herr der Ringe: Die Ringe der Macht",
+          "year": 2022,
+          "poster": "https://images.justwatch.com/poster/356559058/s592/The-Lord-of-the-Rings.jpg"
         }
       ]
     }
@@ -177,7 +177,7 @@
     "adult": false
   },
   "_meta": {
-    "generatedAt": "2026-12-16T16:37:03.148Z",
+    "generatedAt": "2026-12-17T12:14:15.187Z",
     "source": "https://www.justwatch.com/de/streaming-charts",
     "country": "DE",
     "tmdbMovies": [
@@ -186,23 +186,23 @@
       "tmdb:693134",
       "tmdb:1205656",
       "tmdb:287903",
-      "tmdb:1625106",
-      "tmdb:1368337",
       "tmdb:1623160",
-      "tmdb:969681",
-      "tmdb:950237"
+      "tmdb:1625106",
+      "tmdb:1228834",
+      "tmdb:1368337",
+      "tmdb:961484"
     ],
     "tmdbShows": [
-      "tmdb:338215",
       "tmdb:2566",
       "tmdb:64122",
-      "tmdb:124364",
+      "tmdb:338215",
       "tmdb:270596",
+      "tmdb:124364",
       "tmdb:2985",
       "tmdb:242953",
-      "tmdb:107113",
-      "tmdb:250670",
-      "tmdb:292741"
+      "tmdb:292741",
+      "tmdb:103540",
+      "tmdb:84773"
     ]
   }
 }

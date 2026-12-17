@@ -36,11 +36,25 @@
       "poster": "https://images.justwatch.com/poster/8642669/s592/Krampus.jpg"
     },
     {
+      "id": "tmdb:1623160",
+      "type": "movie",
+      "name": "Im Namen der Anderen",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/359186133/s592/proxies.jpg"
+    },
+    {
       "id": "tmdb:1625106",
       "type": "movie",
       "name": "Permafrost",
       "year": 2026,
       "poster": "https://images.justwatch.com/poster/359180176/s592/permafrost-2026.jpg"
+    },
+    {
+      "id": "tmdb:1228834",
+      "type": "movie",
+      "name": "The Fix",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/347492077/s592/the-fix-2026.jpg"
     },
     {
       "id": "tmdb:1368337",
@@ -50,25 +64,11 @@
       "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
     },
     {
-      "id": "tmdb:1623160",
+      "id": "tmdb:961484",
       "type": "movie",
-      "name": "Im Namen der Anderen",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/359186133/s592/proxies.jpg"
-    },
-    {
-      "id": "tmdb:969681",
-      "type": "movie",
-      "name": "Spider-Man: Brand New Day",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/355176085/s592/spider-man-4.jpg"
-    },
-    {
-      "id": "tmdb:950237",
-      "type": "movie",
-      "name": "The 90s Club",
+      "name": "Chase - Nichts hält ihn auf",
       "year": 2022,
-      "poster": "https://images.justwatch.com/poster/354611712/s592/the-90s-club.jpg"
+      "poster": "https://images.justwatch.com/poster/302405406/s592/Chase-2022.jpg"
     }
   ]
 }
