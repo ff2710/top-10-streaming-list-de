@@ -8,20 +8,6 @@
       "poster": "https://images.justwatch.com/poster/349104755/s592/bad-day-2026.jpg"
     },
     {
-      "id": "tmdb:438631",
-      "type": "movie",
-      "name": "Dune",
-      "year": 2021,
-      "poster": "https://images.justwatch.com/poster/253886605/s592/Dune-2020.jpg"
-    },
-    {
-      "id": "tmdb:693134",
-      "type": "movie",
-      "name": "Dune: Part Two",
-      "year": 2024,
-      "poster": "https://images.justwatch.com/poster/335919365/s592/Dune-Part-Two.jpg"
-    },
-    {
       "id": "tmdb:1205656",
       "type": "movie",
       "name": "Hallow Road",
@@ -29,11 +15,11 @@
       "poster": "https://images.justwatch.com/poster/331684818/s592/hallow-road.jpg"
     },
     {
-      "id": "tmdb:287903",
+      "id": "tmdb:438631",
       "type": "movie",
-      "name": "Krampus",
-      "year": 2015,
-      "poster": "https://images.justwatch.com/poster/8642669/s592/Krampus.jpg"
+      "name": "Dune",
+      "year": 2021,
+      "poster": "https://images.justwatch.com/poster/253886605/s592/Dune-2020.jpg"
     },
     {
       "id": "tmdb:1623160",
@@ -43,18 +29,18 @@
       "poster": "https://images.justwatch.com/poster/359186133/s592/proxies.jpg"
     },
     {
-      "id": "tmdb:1625106",
-      "type": "movie",
-      "name": "Permafrost",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/359180176/s592/permafrost-2026.jpg"
-    },
-    {
       "id": "tmdb:1228834",
       "type": "movie",
-      "name": "The Fix",
+      "name": "Operation Blackout - Kein Weg zurück",
       "year": 2026,
       "poster": "https://images.justwatch.com/poster/347492077/s592/the-fix-2026.jpg"
+    },
+    {
+      "id": "tmdb:693134",
+      "type": "movie",
+      "name": "Dune: Part Two",
+      "year": 2024,
+      "poster": "https://images.justwatch.com/poster/335919365/s592/Dune-Part-Two.jpg"
     },
     {
       "id": "tmdb:1368337",
@@ -64,11 +50,25 @@
       "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
     },
     {
-      "id": "tmdb:961484",
+      "id": "tmdb:1003596",
       "type": "movie",
-      "name": "Chase - Nichts hält ihn auf",
+      "name": "Avengers: Doomsday",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/358420472/s592/Avengers-The-Kang-Dynasty.jpg"
+    },
+    {
+      "id": "tmdb:913290",
+      "type": "movie",
+      "name": "Barbarian",
       "year": 2022,
-      "poster": "https://images.justwatch.com/poster/302405406/s592/Chase-2022.jpg"
+      "poster": "https://images.justwatch.com/poster/301642350/s592/Barbarian.jpg"
+    },
+    {
+      "id": "tmdb:1600653",
+      "type": "movie",
+      "name": "12 Dates bis Weihnachten",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/356938984/s592/12-dates-bis-weihnachten.jpg"
     }
   ]
 }

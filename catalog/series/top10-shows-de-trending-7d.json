@@ -15,18 +15,11 @@
       "poster": "https://images.justwatch.com/poster/306325090/s592/The-Shannara-Chronicles.jpg"
     },
     {
-      "id": "tmdb:338215",
+      "id": "tmdb:337372",
       "type": "series",
-      "name": "Der Aufruhr",
+      "name": "Eshref Tek",
       "year": 2026,
-      "poster": "https://images.justwatch.com/poster/359247117/s592/the-riot.jpg"
-    },
-    {
-      "id": "tmdb:270596",
-      "type": "series",
-      "name": "The Murder of JonBenét Ramsey",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/359247135/s592/the-murder-of-jonbenet-ramsey.jpg"
+      "poster": "https://images.justwatch.com/poster/358337929/s592/eshref-tek.jpg"
     },
     {
       "id": "tmdb:124364",
@@ -36,18 +29,11 @@
       "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
     },
     {
-      "id": "tmdb:2985",
+      "id": "tmdb:270596",
       "type": "series",
-      "name": "Andromeda",
-      "year": 2000,
-      "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
-    },
-    {
-      "id": "tmdb:242953",
-      "type": "series",
-      "name": "Sphinx",
-      "year": 2024,
-      "poster": "https://images.justwatch.com/poster/302837681/s592/sphinx.jpg"
+      "name": "The Murder of JonBenét Ramsey",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/359247135/s592/the-murder-of-jonbenet-ramsey.jpg"
     },
     {
       "id": "tmdb:292741",
@@ -55,6 +41,13 @@
       "name": "Nocturne",
       "year": 2026,
       "poster": "https://images.justwatch.com/poster/355257001/s592/lazarus.jpg"
+    },
+    {
+      "id": "tmdb:2985",
+      "type": "series",
+      "name": "Andromeda",
+      "year": 2000,
+      "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
     },
     {
       "id": "tmdb:103540",
@@ -69,6 +62,13 @@
       "name": "Der Herr der Ringe: Die Ringe der Macht",
       "year": 2022,
       "poster": "https://images.justwatch.com/poster/356559058/s592/The-Lord-of-the-Rings.jpg"
+    },
+    {
+      "id": "tmdb:79744",
+      "type": "series",
+      "name": "The Rookie",
+      "year": 2018,
+      "poster": "https://images.justwatch.com/poster/109005818/s592/The-Rookie.jpg"
     }
   ]
 }
