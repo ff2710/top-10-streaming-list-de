@@ -8,18 +8,18 @@
       "poster": "https://images.justwatch.com/poster/354587758/s592/Dead-Like-Me.jpg"
     },
     {
-      "id": "tmdb:64122",
-      "type": "series",
-      "name": "The Shannara Chronicles",
-      "year": 2016,
-      "poster": "https://images.justwatch.com/poster/306325090/s592/The-Shannara-Chronicles.jpg"
-    },
-    {
       "id": "tmdb:337372",
       "type": "series",
       "name": "Eshref Tek",
       "year": 2026,
       "poster": "https://images.justwatch.com/poster/358337929/s592/eshref-tek.jpg"
+    },
+    {
+      "id": "tmdb:64122",
+      "type": "series",
+      "name": "The Shannara Chronicles",
+      "year": 2016,
+      "poster": "https://images.justwatch.com/poster/306325090/s592/The-Shannara-Chronicles.jpg"
     },
     {
       "id": "tmdb:124364",
@@ -29,32 +29,11 @@
       "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
     },
     {
-      "id": "tmdb:270596",
-      "type": "series",
-      "name": "The Murder of JonBenét Ramsey",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/359247135/s592/the-murder-of-jonbenet-ramsey.jpg"
-    },
-    {
       "id": "tmdb:292741",
       "type": "series",
       "name": "Nocturne",
       "year": 2026,
       "poster": "https://images.justwatch.com/poster/355257001/s592/lazarus.jpg"
-    },
-    {
-      "id": "tmdb:2985",
-      "type": "series",
-      "name": "Andromeda",
-      "year": 2000,
-      "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
-    },
-    {
-      "id": "tmdb:103540",
-      "type": "series",
-      "name": "Percy Jackson: Die Serie",
-      "year": 2023,
-      "poster": "https://images.justwatch.com/poster/346660752/s592/Percy-Jackson-and-the-Olympians.jpg"
     },
     {
       "id": "tmdb:84773",
@@ -69,6 +48,27 @@
       "name": "The Rookie",
       "year": 2018,
       "poster": "https://images.justwatch.com/poster/109005818/s592/The-Rookie.jpg"
+    },
+    {
+      "id": "tmdb:247718",
+      "type": "series",
+      "name": "MobLand: Familie bis aufs Blut",
+      "year": 2025,
+      "poster": "https://images.justwatch.com/poster/331097126/s592/mobland.jpg"
+    },
+    {
+      "id": "tmdb:214162",
+      "type": "series",
+      "name": "Animal Control",
+      "year": 2023,
+      "poster": "https://images.justwatch.com/poster/313493617/s592/animal-control.jpg"
+    },
+    {
+      "id": "tmdb:171802",
+      "type": "series",
+      "name": "Blade Runner 2099",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/347616853/s592/blade-runner-2099.jpg"
     }
   ]
 }

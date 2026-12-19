@@ -2,7 +2,7 @@
   "id": "de.justwatch.top10-7days",
   "version": "1.0.0",
   "name": "JustWatch Top 10 Trending DE (7 Days)",
-  "description": "Auto-generated 2026-12-18T11:53:00.245Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
+  "description": "Auto-generated 2026-12-19T11:23:05.276Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
   "logo": "https://www.justwatch.com/appassets/img/logo/JustWatch-logo-large.webp",
   "resources": [
     "catalog"
@@ -29,20 +29,6 @@
           "poster": "https://images.justwatch.com/poster/349104755/s592/bad-day-2026.jpg"
         },
         {
-          "id": "tmdb:1205656",
-          "type": "movie",
-          "name": "Hallow Road",
-          "year": 2025,
-          "poster": "https://images.justwatch.com/poster/331684818/s592/hallow-road.jpg"
-        },
-        {
-          "id": "tmdb:438631",
-          "type": "movie",
-          "name": "Dune",
-          "year": 2021,
-          "poster": "https://images.justwatch.com/poster/253886605/s592/Dune-2020.jpg"
-        },
-        {
           "id": "tmdb:1623160",
           "type": "movie",
           "name": "Im Namen der Anderen",
@@ -54,21 +40,14 @@
           "type": "movie",
           "name": "Operation Blackout - Kein Weg zurück",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/347492077/s592/the-fix-2026.jpg"
+          "poster": "https://images.justwatch.com/poster/359496728/s592/the-fix-2026.jpg"
         },
         {
-          "id": "tmdb:693134",
+          "id": "tmdb:438631",
           "type": "movie",
-          "name": "Dune: Part Two",
-          "year": 2024,
-          "poster": "https://images.justwatch.com/poster/335919365/s592/Dune-Part-Two.jpg"
-        },
-        {
-          "id": "tmdb:1368337",
-          "type": "movie",
-          "name": "Die Odyssee",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
+          "name": "Dune",
+          "year": 2021,
+          "poster": "https://images.justwatch.com/poster/253886605/s592/Dune-2020.jpg"
         },
         {
           "id": "tmdb:1003596",
@@ -78,11 +57,18 @@
           "poster": "https://images.justwatch.com/poster/358420472/s592/Avengers-The-Kang-Dynasty.jpg"
         },
         {
-          "id": "tmdb:913290",
+          "id": "tmdb:1368337",
           "type": "movie",
-          "name": "Barbarian",
-          "year": 2022,
-          "poster": "https://images.justwatch.com/poster/301642350/s592/Barbarian.jpg"
+          "name": "Die Odyssee",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
+        },
+        {
+          "id": "tmdb:693134",
+          "type": "movie",
+          "name": "Dune: Part Two",
+          "year": 2024,
+          "poster": "https://images.justwatch.com/poster/335919365/s592/Dune-Part-Two.jpg"
         },
         {
           "id": "tmdb:1600653",
@@ -90,6 +76,20 @@
           "name": "12 Dates bis Weihnachten",
           "year": 2026,
           "poster": "https://images.justwatch.com/poster/356938984/s592/12-dates-bis-weihnachten.jpg"
+        },
+        {
+          "id": "tmdb:913290",
+          "type": "movie",
+          "name": "Barbarian",
+          "year": 2022,
+          "poster": "https://images.justwatch.com/poster/301642350/s592/Barbarian.jpg"
+        },
+        {
+          "id": "tmdb:961484",
+          "type": "movie",
+          "name": "Chase - Nichts hält ihn auf",
+          "year": 2022,
+          "poster": "https://images.justwatch.com/poster/302405406/s592/Chase-2022.jpg"
         }
       ]
     },
@@ -107,18 +107,18 @@
           "poster": "https://images.justwatch.com/poster/354587758/s592/Dead-Like-Me.jpg"
         },
         {
-          "id": "tmdb:64122",
-          "type": "series",
-          "name": "The Shannara Chronicles",
-          "year": 2016,
-          "poster": "https://images.justwatch.com/poster/306325090/s592/The-Shannara-Chronicles.jpg"
-        },
-        {
           "id": "tmdb:337372",
           "type": "series",
           "name": "Eshref Tek",
           "year": 2026,
           "poster": "https://images.justwatch.com/poster/358337929/s592/eshref-tek.jpg"
+        },
+        {
+          "id": "tmdb:64122",
+          "type": "series",
+          "name": "The Shannara Chronicles",
+          "year": 2016,
+          "poster": "https://images.justwatch.com/poster/306325090/s592/The-Shannara-Chronicles.jpg"
         },
         {
           "id": "tmdb:124364",
@@ -128,32 +128,11 @@
           "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
         },
         {
-          "id": "tmdb:270596",
-          "type": "series",
-          "name": "The Murder of JonBenét Ramsey",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/359247135/s592/the-murder-of-jonbenet-ramsey.jpg"
-        },
-        {
           "id": "tmdb:292741",
           "type": "series",
           "name": "Nocturne",
           "year": 2026,
           "poster": "https://images.justwatch.com/poster/355257001/s592/lazarus.jpg"
-        },
-        {
-          "id": "tmdb:2985",
-          "type": "series",
-          "name": "Andromeda",
-          "year": 2000,
-          "poster": "https://images.justwatch.com/poster/244252880/s592/Andromeda.jpg"
-        },
-        {
-          "id": "tmdb:103540",
-          "type": "series",
-          "name": "Percy Jackson: Die Serie",
-          "year": 2023,
-          "poster": "https://images.justwatch.com/poster/346660752/s592/Percy-Jackson-and-the-Olympians.jpg"
         },
         {
           "id": "tmdb:84773",
@@ -168,6 +147,27 @@
           "name": "The Rookie",
           "year": 2018,
           "poster": "https://images.justwatch.com/poster/109005818/s592/The-Rookie.jpg"
+        },
+        {
+          "id": "tmdb:247718",
+          "type": "series",
+          "name": "MobLand: Familie bis aufs Blut",
+          "year": 2025,
+          "poster": "https://images.justwatch.com/poster/331097126/s592/mobland.jpg"
+        },
+        {
+          "id": "tmdb:214162",
+          "type": "series",
+          "name": "Animal Control",
+          "year": 2023,
+          "poster": "https://images.justwatch.com/poster/313493617/s592/animal-control.jpg"
+        },
+        {
+          "id": "tmdb:171802",
+          "type": "series",
+          "name": "Blade Runner 2099",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/347616853/s592/blade-runner-2099.jpg"
         }
       ]
     }
@@ -177,32 +177,32 @@
     "adult": false
   },
   "_meta": {
-    "generatedAt": "2026-12-18T11:53:00.245Z",
+    "generatedAt": "2026-12-19T11:23:05.276Z",
     "source": "https://www.justwatch.com/de/streaming-charts",
     "country": "DE",
     "tmdbMovies": [
       "tmdb:1515392",
-      "tmdb:1205656",
-      "tmdb:438631",
       "tmdb:1623160",
       "tmdb:1228834",
-      "tmdb:693134",
-      "tmdb:1368337",
+      "tmdb:438631",
       "tmdb:1003596",
+      "tmdb:1368337",
+      "tmdb:693134",
+      "tmdb:1600653",
       "tmdb:913290",
-      "tmdb:1600653"
+      "tmdb:961484"
     ],
     "tmdbShows": [
       "tmdb:2566",
-      "tmdb:64122",
       "tmdb:337372",
+      "tmdb:64122",
       "tmdb:124364",
-      "tmdb:270596",
       "tmdb:292741",
-      "tmdb:2985",
-      "tmdb:103540",
       "tmdb:84773",
-      "tmdb:79744"
+      "tmdb:79744",
+      "tmdb:247718",
+      "tmdb:214162",
+      "tmdb:171802"
     ]
   }
 }
