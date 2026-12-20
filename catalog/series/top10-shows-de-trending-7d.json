@@ -15,18 +15,39 @@
       "poster": "https://images.justwatch.com/poster/358337929/s592/eshref-tek.jpg"
     },
     {
-      "id": "tmdb:64122",
-      "type": "series",
-      "name": "The Shannara Chronicles",
-      "year": 2016,
-      "poster": "https://images.justwatch.com/poster/306325090/s592/The-Shannara-Chronicles.jpg"
-    },
-    {
       "id": "tmdb:124364",
       "type": "series",
       "name": "From",
       "year": 2022,
       "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
+    },
+    {
+      "id": "tmdb:214162",
+      "type": "series",
+      "name": "Animal Control",
+      "year": 2023,
+      "poster": "https://images.justwatch.com/poster/313493617/s592/animal-control.jpg"
+    },
+    {
+      "id": "tmdb:79744",
+      "type": "series",
+      "name": "The Rookie",
+      "year": 2018,
+      "poster": "https://images.justwatch.com/poster/109005818/s592/The-Rookie.jpg"
+    },
+    {
+      "id": "tmdb:296244",
+      "type": "series",
+      "name": "Frisco King",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
+    },
+    {
+      "id": "tmdb:289729",
+      "type": "series",
+      "name": "Fremde Erde",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/354789546/s592/unaccustomed-earth.jpg"
     },
     {
       "id": "tmdb:292741",
@@ -43,32 +64,11 @@
       "poster": "https://images.justwatch.com/poster/356559058/s592/The-Lord-of-the-Rings.jpg"
     },
     {
-      "id": "tmdb:79744",
-      "type": "series",
-      "name": "The Rookie",
-      "year": 2018,
-      "poster": "https://images.justwatch.com/poster/109005818/s592/The-Rookie.jpg"
-    },
-    {
       "id": "tmdb:247718",
       "type": "series",
       "name": "MobLand: Familie bis aufs Blut",
       "year": 2025,
       "poster": "https://images.justwatch.com/poster/331097126/s592/mobland.jpg"
-    },
-    {
-      "id": "tmdb:214162",
-      "type": "series",
-      "name": "Animal Control",
-      "year": 2023,
-      "poster": "https://images.justwatch.com/poster/313493617/s592/animal-control.jpg"
-    },
-    {
-      "id": "tmdb:171802",
-      "type": "series",
-      "name": "Blade Runner 2099",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/347616853/s592/blade-runner-2099.jpg"
     }
   ]
 }

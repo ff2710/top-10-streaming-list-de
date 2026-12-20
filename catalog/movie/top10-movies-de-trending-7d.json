@@ -1,13 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:1515392",
-      "type": "movie",
-      "name": "Bad Day",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/349104755/s592/bad-day-2026.jpg"
-    },
-    {
       "id": "tmdb:1623160",
       "type": "movie",
       "name": "Im Namen der Anderen",
@@ -20,13 +13,6 @@
       "name": "Operation Blackout - Kein Weg zurück",
       "year": 2026,
       "poster": "https://images.justwatch.com/poster/359496728/s592/the-fix-2026.jpg"
-    },
-    {
-      "id": "tmdb:438631",
-      "type": "movie",
-      "name": "Dune",
-      "year": 2021,
-      "poster": "https://images.justwatch.com/poster/253886605/s592/Dune-2020.jpg"
     },
     {
       "id": "tmdb:1003596",
@@ -43,11 +29,11 @@
       "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
     },
     {
-      "id": "tmdb:693134",
+      "id": "tmdb:438631",
       "type": "movie",
-      "name": "Dune: Part Two",
-      "year": 2024,
-      "poster": "https://images.justwatch.com/poster/335919365/s592/Dune-Part-Two.jpg"
+      "name": "Dune",
+      "year": 2021,
+      "poster": "https://images.justwatch.com/poster/253886605/s592/Dune-2020.jpg"
     },
     {
       "id": "tmdb:1600653",
@@ -57,18 +43,32 @@
       "poster": "https://images.justwatch.com/poster/356938984/s592/12-dates-bis-weihnachten.jpg"
     },
     {
-      "id": "tmdb:913290",
+      "id": "tmdb:563468",
       "type": "movie",
-      "name": "Barbarian",
-      "year": 2022,
-      "poster": "https://images.justwatch.com/poster/301642350/s592/Barbarian.jpg"
+      "name": "The Hidden City",
+      "year": 2018,
+      "poster": "https://images.justwatch.com/poster/335021392/s592/The-Hidden-City.jpg"
     },
     {
-      "id": "tmdb:961484",
+      "id": "tmdb:1515392",
       "type": "movie",
-      "name": "Chase - Nichts hält ihn auf",
-      "year": 2022,
-      "poster": "https://images.justwatch.com/poster/302405406/s592/Chase-2022.jpg"
+      "name": "Bad Day",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/349104755/s592/bad-day-2026.jpg"
+    },
+    {
+      "id": "tmdb:1170608",
+      "type": "movie",
+      "name": "Dune: Part Three",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/359523521/s592/dune-part-three.jpg"
+    },
+    {
+      "id": "tmdb:1870711",
+      "type": "movie",
+      "name": "Avengers: Doomsday World Premiere",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/359129601/s592/avengers-doomsday-world-premiere.jpg"
     }
   ]
 }
