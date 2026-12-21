@@ -2,7 +2,7 @@
   "id": "de.justwatch.top10-7days",
   "version": "1.0.0",
   "name": "JustWatch Top 10 Trending DE (7 Days)",
-  "description": "Auto-generated 2026-12-20T11:29:36.716Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
+  "description": "Auto-generated 2026-12-21T13:59:54.635Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
   "logo": "https://www.justwatch.com/appassets/img/logo/JustWatch-logo-large.webp",
   "resources": [
     "catalog"
@@ -22,6 +22,20 @@
       "extra": [],
       "items": [
         {
+          "id": "tmdb:1003596",
+          "type": "movie",
+          "name": "Avengers: Doomsday",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/359593619/s592/Avengers-The-Kang-Dynasty.jpg"
+        },
+        {
+          "id": "tmdb:1228834",
+          "type": "movie",
+          "name": "Operation Blackout - Kein Weg zurück",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/359596578/s592/the-fix-2026.jpg"
+        },
+        {
           "id": "tmdb:1623160",
           "type": "movie",
           "name": "Im Namen der Anderen",
@@ -29,18 +43,11 @@
           "poster": "https://images.justwatch.com/poster/359186133/s592/proxies.jpg"
         },
         {
-          "id": "tmdb:1228834",
+          "id": "tmdb:940009",
           "type": "movie",
-          "name": "Operation Blackout - Kein Weg zurück",
+          "name": "Ray Gunn",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/359496728/s592/the-fix-2026.jpg"
-        },
-        {
-          "id": "tmdb:1003596",
-          "type": "movie",
-          "name": "Avengers: Doomsday",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/358420472/s592/Avengers-The-Kang-Dynasty.jpg"
+          "poster": "https://images.justwatch.com/poster/359570103/s592/ray-gunn.jpg"
         },
         {
           "id": "tmdb:1368337",
@@ -50,13 +57,6 @@
           "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
         },
         {
-          "id": "tmdb:438631",
-          "type": "movie",
-          "name": "Dune",
-          "year": 2021,
-          "poster": "https://images.justwatch.com/poster/253886605/s592/Dune-2020.jpg"
-        },
-        {
           "id": "tmdb:1600653",
           "type": "movie",
           "name": "12 Dates bis Weihnachten",
@@ -64,18 +64,11 @@
           "poster": "https://images.justwatch.com/poster/356938984/s592/12-dates-bis-weihnachten.jpg"
         },
         {
-          "id": "tmdb:563468",
+          "id": "tmdb:575265",
           "type": "movie",
-          "name": "The Hidden City",
-          "year": 2018,
-          "poster": "https://images.justwatch.com/poster/335021392/s592/The-Hidden-City.jpg"
-        },
-        {
-          "id": "tmdb:1515392",
-          "type": "movie",
-          "name": "Bad Day",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/349104755/s592/bad-day-2026.jpg"
+          "name": "Mission: Impossible – The Final Reckoning",
+          "year": 2025,
+          "poster": "https://images.justwatch.com/poster/334760016/s592/mission-impossible-the-final-reckoning.jpg"
         },
         {
           "id": "tmdb:1170608",
@@ -83,6 +76,13 @@
           "name": "Dune: Part Three",
           "year": 2026,
           "poster": "https://images.justwatch.com/poster/359523521/s592/dune-part-three.jpg"
+        },
+        {
+          "id": "tmdb:563468",
+          "type": "movie",
+          "name": "The Hidden City",
+          "year": 2018,
+          "poster": "https://images.justwatch.com/poster/335021392/s592/The-Hidden-City.jpg"
         },
         {
           "id": "tmdb:1870711",
@@ -114,11 +114,11 @@
           "poster": "https://images.justwatch.com/poster/358337929/s592/eshref-tek.jpg"
         },
         {
-          "id": "tmdb:124364",
+          "id": "tmdb:296244",
           "type": "series",
-          "name": "From",
-          "year": 2022,
-          "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
+          "name": "Frisco King",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
         },
         {
           "id": "tmdb:214162",
@@ -128,6 +128,20 @@
           "poster": "https://images.justwatch.com/poster/313493617/s592/animal-control.jpg"
         },
         {
+          "id": "tmdb:289729",
+          "type": "series",
+          "name": "Fremde Erde",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/359572934/s592/unaccustomed-earth.jpg"
+        },
+        {
+          "id": "tmdb:124364",
+          "type": "series",
+          "name": "From",
+          "year": 2022,
+          "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
+        },
+        {
           "id": "tmdb:79744",
           "type": "series",
           "name": "The Rookie",
@@ -135,25 +149,11 @@
           "poster": "https://images.justwatch.com/poster/109005818/s592/The-Rookie.jpg"
         },
         {
-          "id": "tmdb:296244",
+          "id": "tmdb:153312",
           "type": "series",
-          "name": "Frisco King",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
-        },
-        {
-          "id": "tmdb:289729",
-          "type": "series",
-          "name": "Fremde Erde",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/354789546/s592/unaccustomed-earth.jpg"
-        },
-        {
-          "id": "tmdb:292741",
-          "type": "series",
-          "name": "Nocturne",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/355257001/s592/lazarus.jpg"
+          "name": "Tulsa King",
+          "year": 2022,
+          "poster": "https://images.justwatch.com/poster/337316136/s592/Tulsa-King.jpg"
         },
         {
           "id": "tmdb:84773",
@@ -177,30 +177,30 @@
     "adult": false
   },
   "_meta": {
-    "generatedAt": "2026-12-20T11:29:36.716Z",
+    "generatedAt": "2026-12-21T13:59:54.635Z",
     "source": "https://www.justwatch.com/de/streaming-charts",
     "country": "DE",
     "tmdbMovies": [
-      "tmdb:1623160",
-      "tmdb:1228834",
       "tmdb:1003596",
+      "tmdb:1228834",
+      "tmdb:1623160",
+      "tmdb:940009",
       "tmdb:1368337",
-      "tmdb:438631",
       "tmdb:1600653",
-      "tmdb:563468",
-      "tmdb:1515392",
+      "tmdb:575265",
       "tmdb:1170608",
+      "tmdb:563468",
       "tmdb:1870711"
     ],
     "tmdbShows": [
       "tmdb:2566",
       "tmdb:337372",
-      "tmdb:124364",
-      "tmdb:214162",
-      "tmdb:79744",
       "tmdb:296244",
+      "tmdb:214162",
       "tmdb:289729",
-      "tmdb:292741",
+      "tmdb:124364",
+      "tmdb:79744",
+      "tmdb:153312",
       "tmdb:84773",
       "tmdb:247718"
     ]

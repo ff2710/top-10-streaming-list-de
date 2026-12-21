@@ -15,11 +15,11 @@
       "poster": "https://images.justwatch.com/poster/358337929/s592/eshref-tek.jpg"
     },
     {
-      "id": "tmdb:124364",
+      "id": "tmdb:296244",
       "type": "series",
-      "name": "From",
-      "year": 2022,
-      "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
+      "name": "Frisco King",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
     },
     {
       "id": "tmdb:214162",
@@ -29,6 +29,20 @@
       "poster": "https://images.justwatch.com/poster/313493617/s592/animal-control.jpg"
     },
     {
+      "id": "tmdb:289729",
+      "type": "series",
+      "name": "Fremde Erde",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/359572934/s592/unaccustomed-earth.jpg"
+    },
+    {
+      "id": "tmdb:124364",
+      "type": "series",
+      "name": "From",
+      "year": 2022,
+      "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
+    },
+    {
       "id": "tmdb:79744",
       "type": "series",
       "name": "The Rookie",
@@ -36,25 +50,11 @@
       "poster": "https://images.justwatch.com/poster/109005818/s592/The-Rookie.jpg"
     },
     {
-      "id": "tmdb:296244",
+      "id": "tmdb:153312",
       "type": "series",
-      "name": "Frisco King",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
-    },
-    {
-      "id": "tmdb:289729",
-      "type": "series",
-      "name": "Fremde Erde",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/354789546/s592/unaccustomed-earth.jpg"
-    },
-    {
-      "id": "tmdb:292741",
-      "type": "series",
-      "name": "Nocturne",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/355257001/s592/lazarus.jpg"
+      "name": "Tulsa King",
+      "year": 2022,
+      "poster": "https://images.justwatch.com/poster/337316136/s592/Tulsa-King.jpg"
     },
     {
       "id": "tmdb:84773",
