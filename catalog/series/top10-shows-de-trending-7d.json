@@ -22,32 +22,11 @@
       "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
     },
     {
-      "id": "tmdb:214162",
-      "type": "series",
-      "name": "Animal Control",
-      "year": 2023,
-      "poster": "https://images.justwatch.com/poster/313493617/s592/animal-control.jpg"
-    },
-    {
       "id": "tmdb:289729",
       "type": "series",
       "name": "Fremde Erde",
       "year": 2026,
       "poster": "https://images.justwatch.com/poster/359572934/s592/unaccustomed-earth.jpg"
-    },
-    {
-      "id": "tmdb:124364",
-      "type": "series",
-      "name": "From",
-      "year": 2022,
-      "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
-    },
-    {
-      "id": "tmdb:79744",
-      "type": "series",
-      "name": "The Rookie",
-      "year": 2018,
-      "poster": "https://images.justwatch.com/poster/109005818/s592/The-Rookie.jpg"
     },
     {
       "id": "tmdb:153312",
@@ -57,11 +36,18 @@
       "poster": "https://images.justwatch.com/poster/337316136/s592/Tulsa-King.jpg"
     },
     {
-      "id": "tmdb:84773",
+      "id": "tmdb:79744",
       "type": "series",
-      "name": "Der Herr der Ringe: Die Ringe der Macht",
+      "name": "The Rookie",
+      "year": 2018,
+      "poster": "https://images.justwatch.com/poster/109005818/s592/The-Rookie.jpg"
+    },
+    {
+      "id": "tmdb:124364",
+      "type": "series",
+      "name": "From",
       "year": 2022,
-      "poster": "https://images.justwatch.com/poster/356559058/s592/The-Lord-of-the-Rings.jpg"
+      "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
     },
     {
       "id": "tmdb:247718",
@@ -69,6 +55,20 @@
       "name": "MobLand: Familie bis aufs Blut",
       "year": 2025,
       "poster": "https://images.justwatch.com/poster/331097126/s592/mobland.jpg"
+    },
+    {
+      "id": "tmdb:81299",
+      "type": "series",
+      "name": "Shadowlands",
+      "year": 2018,
+      "poster": "https://images.justwatch.com/poster/75572656/s592/shadowlands.jpg"
+    },
+    {
+      "id": "tmdb:46511",
+      "type": "series",
+      "name": "Utopia",
+      "year": 2013,
+      "poster": "https://images.justwatch.com/poster/324538841/s592/Utopia-2013.jpg"
     }
   ]
 }

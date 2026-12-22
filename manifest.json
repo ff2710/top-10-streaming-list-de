@@ -2,7 +2,7 @@
   "id": "de.justwatch.top10-7days",
   "version": "1.0.0",
   "name": "JustWatch Top 10 Trending DE (7 Days)",
-  "description": "Auto-generated 2026-12-21T13:59:54.635Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
+  "description": "Auto-generated 2026-12-22T13:20:44.365Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
   "logo": "https://www.justwatch.com/appassets/img/logo/JustWatch-logo-large.webp",
   "resources": [
     "catalog"
@@ -57,6 +57,13 @@
           "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
         },
         {
+          "id": "tmdb:1170608",
+          "type": "movie",
+          "name": "Dune: Part Three",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/359523521/s592/dune-part-three.jpg"
+        },
+        {
           "id": "tmdb:1600653",
           "type": "movie",
           "name": "12 Dates bis Weihnachten",
@@ -64,18 +71,11 @@
           "poster": "https://images.justwatch.com/poster/356938984/s592/12-dates-bis-weihnachten.jpg"
         },
         {
-          "id": "tmdb:575265",
+          "id": "tmdb:1127648",
           "type": "movie",
-          "name": "Mission: Impossible – The Final Reckoning",
+          "name": "Bonjour Tristesse",
           "year": 2025,
-          "poster": "https://images.justwatch.com/poster/334760016/s592/mission-impossible-the-final-reckoning.jpg"
-        },
-        {
-          "id": "tmdb:1170608",
-          "type": "movie",
-          "name": "Dune: Part Three",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/359523521/s592/dune-part-three.jpg"
+          "poster": "https://images.justwatch.com/poster/332075341/s592/bonjour-tristesse-2025.jpg"
         },
         {
           "id": "tmdb:563468",
@@ -85,11 +85,11 @@
           "poster": "https://images.justwatch.com/poster/335021392/s592/The-Hidden-City.jpg"
         },
         {
-          "id": "tmdb:1870711",
+          "id": "tmdb:1291595",
           "type": "movie",
-          "name": "Avengers: Doomsday World Premiere",
+          "name": "Insidious: Out of the Further",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/359129601/s592/avengers-doomsday-world-premiere.jpg"
+          "poster": "https://images.justwatch.com/poster/355225010/s592/insidious-6.jpg"
         }
       ]
     },
@@ -121,32 +121,11 @@
           "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
         },
         {
-          "id": "tmdb:214162",
-          "type": "series",
-          "name": "Animal Control",
-          "year": 2023,
-          "poster": "https://images.justwatch.com/poster/313493617/s592/animal-control.jpg"
-        },
-        {
           "id": "tmdb:289729",
           "type": "series",
           "name": "Fremde Erde",
           "year": 2026,
           "poster": "https://images.justwatch.com/poster/359572934/s592/unaccustomed-earth.jpg"
-        },
-        {
-          "id": "tmdb:124364",
-          "type": "series",
-          "name": "From",
-          "year": 2022,
-          "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
-        },
-        {
-          "id": "tmdb:79744",
-          "type": "series",
-          "name": "The Rookie",
-          "year": 2018,
-          "poster": "https://images.justwatch.com/poster/109005818/s592/The-Rookie.jpg"
         },
         {
           "id": "tmdb:153312",
@@ -156,11 +135,18 @@
           "poster": "https://images.justwatch.com/poster/337316136/s592/Tulsa-King.jpg"
         },
         {
-          "id": "tmdb:84773",
+          "id": "tmdb:79744",
           "type": "series",
-          "name": "Der Herr der Ringe: Die Ringe der Macht",
+          "name": "The Rookie",
+          "year": 2018,
+          "poster": "https://images.justwatch.com/poster/109005818/s592/The-Rookie.jpg"
+        },
+        {
+          "id": "tmdb:124364",
+          "type": "series",
+          "name": "From",
           "year": 2022,
-          "poster": "https://images.justwatch.com/poster/356559058/s592/The-Lord-of-the-Rings.jpg"
+          "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
         },
         {
           "id": "tmdb:247718",
@@ -168,6 +154,20 @@
           "name": "MobLand: Familie bis aufs Blut",
           "year": 2025,
           "poster": "https://images.justwatch.com/poster/331097126/s592/mobland.jpg"
+        },
+        {
+          "id": "tmdb:81299",
+          "type": "series",
+          "name": "Shadowlands",
+          "year": 2018,
+          "poster": "https://images.justwatch.com/poster/75572656/s592/shadowlands.jpg"
+        },
+        {
+          "id": "tmdb:46511",
+          "type": "series",
+          "name": "Utopia",
+          "year": 2013,
+          "poster": "https://images.justwatch.com/poster/324538841/s592/Utopia-2013.jpg"
         }
       ]
     }
@@ -177,7 +177,7 @@
     "adult": false
   },
   "_meta": {
-    "generatedAt": "2026-12-21T13:59:54.635Z",
+    "generatedAt": "2026-12-22T13:20:44.365Z",
     "source": "https://www.justwatch.com/de/streaming-charts",
     "country": "DE",
     "tmdbMovies": [
@@ -186,23 +186,23 @@
       "tmdb:1623160",
       "tmdb:940009",
       "tmdb:1368337",
-      "tmdb:1600653",
-      "tmdb:575265",
       "tmdb:1170608",
+      "tmdb:1600653",
+      "tmdb:1127648",
       "tmdb:563468",
-      "tmdb:1870711"
+      "tmdb:1291595"
     ],
     "tmdbShows": [
       "tmdb:2566",
       "tmdb:337372",
       "tmdb:296244",
-      "tmdb:214162",
       "tmdb:289729",
-      "tmdb:124364",
-      "tmdb:79744",
       "tmdb:153312",
-      "tmdb:84773",
-      "tmdb:247718"
+      "tmdb:79744",
+      "tmdb:124364",
+      "tmdb:247718",
+      "tmdb:81299",
+      "tmdb:46511"
     ]
   }
 }
