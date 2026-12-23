@@ -15,13 +15,6 @@
       "poster": "https://images.justwatch.com/poster/359596578/s592/the-fix-2026.jpg"
     },
     {
-      "id": "tmdb:1623160",
-      "type": "movie",
-      "name": "Im Namen der Anderen",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/359186133/s592/proxies.jpg"
-    },
-    {
       "id": "tmdb:940009",
       "type": "movie",
       "name": "Ray Gunn",
@@ -29,25 +22,18 @@
       "poster": "https://images.justwatch.com/poster/359570103/s592/ray-gunn.jpg"
     },
     {
+      "id": "tmdb:1623160",
+      "type": "movie",
+      "name": "Im Namen der Anderen",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/359186133/s592/proxies.jpg"
+    },
+    {
       "id": "tmdb:1368337",
       "type": "movie",
       "name": "Die Odyssee",
       "year": 2026,
       "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
-    },
-    {
-      "id": "tmdb:1170608",
-      "type": "movie",
-      "name": "Dune: Part Three",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/359523521/s592/dune-part-three.jpg"
-    },
-    {
-      "id": "tmdb:1600653",
-      "type": "movie",
-      "name": "12 Dates bis Weihnachten",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/356938984/s592/12-dates-bis-weihnachten.jpg"
     },
     {
       "id": "tmdb:1127648",
@@ -69,6 +55,20 @@
       "name": "Insidious: Out of the Further",
       "year": 2026,
       "poster": "https://images.justwatch.com/poster/355225010/s592/insidious-6.jpg"
+    },
+    {
+      "id": "tmdb:1170608",
+      "type": "movie",
+      "name": "Dune: Part Three",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/359523521/s592/dune-part-three.jpg"
+    },
+    {
+      "id": "tmdb:1870711",
+      "type": "movie",
+      "name": "Avengers: Doomsday World Premiere",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/359129601/s592/avengers-doomsday-world-premiere.jpg"
     }
   ]
 }

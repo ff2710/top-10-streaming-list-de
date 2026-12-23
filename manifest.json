@@ -2,7 +2,7 @@
   "id": "de.justwatch.top10-7days",
   "version": "1.0.0",
   "name": "JustWatch Top 10 Trending DE (7 Days)",
-  "description": "Auto-generated 2026-12-22T13:20:44.365Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
+  "description": "Auto-generated 2026-12-23T12:58:48.890Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
   "logo": "https://www.justwatch.com/appassets/img/logo/JustWatch-logo-large.webp",
   "resources": [
     "catalog"
@@ -36,13 +36,6 @@
           "poster": "https://images.justwatch.com/poster/359596578/s592/the-fix-2026.jpg"
         },
         {
-          "id": "tmdb:1623160",
-          "type": "movie",
-          "name": "Im Namen der Anderen",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/359186133/s592/proxies.jpg"
-        },
-        {
           "id": "tmdb:940009",
           "type": "movie",
           "name": "Ray Gunn",
@@ -50,25 +43,18 @@
           "poster": "https://images.justwatch.com/poster/359570103/s592/ray-gunn.jpg"
         },
         {
+          "id": "tmdb:1623160",
+          "type": "movie",
+          "name": "Im Namen der Anderen",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/359186133/s592/proxies.jpg"
+        },
+        {
           "id": "tmdb:1368337",
           "type": "movie",
           "name": "Die Odyssee",
           "year": 2026,
           "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
-        },
-        {
-          "id": "tmdb:1170608",
-          "type": "movie",
-          "name": "Dune: Part Three",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/359523521/s592/dune-part-three.jpg"
-        },
-        {
-          "id": "tmdb:1600653",
-          "type": "movie",
-          "name": "12 Dates bis Weihnachten",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/356938984/s592/12-dates-bis-weihnachten.jpg"
         },
         {
           "id": "tmdb:1127648",
@@ -90,6 +76,20 @@
           "name": "Insidious: Out of the Further",
           "year": 2026,
           "poster": "https://images.justwatch.com/poster/355225010/s592/insidious-6.jpg"
+        },
+        {
+          "id": "tmdb:1170608",
+          "type": "movie",
+          "name": "Dune: Part Three",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/359523521/s592/dune-part-three.jpg"
+        },
+        {
+          "id": "tmdb:1870711",
+          "type": "movie",
+          "name": "Avengers: Doomsday World Premiere",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/359129601/s592/avengers-doomsday-world-premiere.jpg"
         }
       ]
     },
@@ -135,11 +135,25 @@
           "poster": "https://images.justwatch.com/poster/337316136/s592/Tulsa-King.jpg"
         },
         {
+          "id": "tmdb:81299",
+          "type": "series",
+          "name": "Shadowlands",
+          "year": 2018,
+          "poster": "https://images.justwatch.com/poster/75572656/s592/shadowlands.jpg"
+        },
+        {
           "id": "tmdb:79744",
           "type": "series",
           "name": "The Rookie",
           "year": 2018,
           "poster": "https://images.justwatch.com/poster/109005818/s592/The-Rookie.jpg"
+        },
+        {
+          "id": "tmdb:46511",
+          "type": "series",
+          "name": "Utopia",
+          "year": 2013,
+          "poster": "https://images.justwatch.com/poster/324538841/s592/Utopia-2013.jpg"
         },
         {
           "id": "tmdb:124364",
@@ -154,20 +168,6 @@
           "name": "MobLand: Familie bis aufs Blut",
           "year": 2025,
           "poster": "https://images.justwatch.com/poster/331097126/s592/mobland.jpg"
-        },
-        {
-          "id": "tmdb:81299",
-          "type": "series",
-          "name": "Shadowlands",
-          "year": 2018,
-          "poster": "https://images.justwatch.com/poster/75572656/s592/shadowlands.jpg"
-        },
-        {
-          "id": "tmdb:46511",
-          "type": "series",
-          "name": "Utopia",
-          "year": 2013,
-          "poster": "https://images.justwatch.com/poster/324538841/s592/Utopia-2013.jpg"
         }
       ]
     }
@@ -177,20 +177,20 @@
     "adult": false
   },
   "_meta": {
-    "generatedAt": "2026-12-22T13:20:44.365Z",
+    "generatedAt": "2026-12-23T12:58:48.890Z",
     "source": "https://www.justwatch.com/de/streaming-charts",
     "country": "DE",
     "tmdbMovies": [
       "tmdb:1003596",
       "tmdb:1228834",
-      "tmdb:1623160",
       "tmdb:940009",
+      "tmdb:1623160",
       "tmdb:1368337",
-      "tmdb:1170608",
-      "tmdb:1600653",
       "tmdb:1127648",
       "tmdb:563468",
-      "tmdb:1291595"
+      "tmdb:1291595",
+      "tmdb:1170608",
+      "tmdb:1870711"
     ],
     "tmdbShows": [
       "tmdb:2566",
@@ -198,11 +198,11 @@
       "tmdb:296244",
       "tmdb:289729",
       "tmdb:153312",
-      "tmdb:79744",
-      "tmdb:124364",
-      "tmdb:247718",
       "tmdb:81299",
-      "tmdb:46511"
+      "tmdb:79744",
+      "tmdb:46511",
+      "tmdb:124364",
+      "tmdb:247718"
     ]
   }
 }
