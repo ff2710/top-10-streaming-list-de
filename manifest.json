@@ -2,7 +2,7 @@
   "id": "de.justwatch.top10-7days",
   "version": "1.0.0",
   "name": "JustWatch Top 10 Trending DE (7 Days)",
-  "description": "Auto-generated 2026-12-25T12:56:57.443Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
+  "description": "Auto-generated 2026-12-26T12:16:54.129Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
   "logo": "https://www.justwatch.com/appassets/img/logo/JustWatch-logo-large.webp",
   "resources": [
     "catalog"
@@ -22,13 +22,6 @@
       "extra": [],
       "items": [
         {
-          "id": "tmdb:940009",
-          "type": "movie",
-          "name": "Ray Gunn",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/359570103/s592/ray-gunn.jpg"
-        },
-        {
           "id": "tmdb:1457866",
           "type": "movie",
           "name": "The Further Mis-Adventures of Cliff Booth",
@@ -43,11 +36,11 @@
           "poster": "https://images.justwatch.com/poster/302244613/s592/Kevin-Allein-zu-Haus.jpg"
         },
         {
-          "id": "tmdb:1127648",
+          "id": "tmdb:940009",
           "type": "movie",
-          "name": "Bonjour Tristesse",
-          "year": 2025,
-          "poster": "https://images.justwatch.com/poster/332075341/s592/bonjour-tristesse-2025.jpg"
+          "name": "Ray Gunn",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/359570103/s592/ray-gunn.jpg"
         },
         {
           "id": "tmdb:1087192",
@@ -55,13 +48,6 @@
           "name": "Drachenzähmen leicht gemacht",
           "year": 2025,
           "poster": "https://images.justwatch.com/poster/333127969/s592/drachenzaehmen-leicht-gemacht-2025.jpg"
-        },
-        {
-          "id": "tmdb:1003596",
-          "type": "movie",
-          "name": "Avengers: Doomsday",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/359593619/s592/Avengers-The-Kang-Dynasty.jpg"
         },
         {
           "id": "tmdb:1291595",
@@ -78,18 +64,32 @@
           "poster": "https://images.justwatch.com/poster/131595692/s592/Schoene-Bescherung.jpg"
         },
         {
-          "id": "tmdb:1870711",
-          "type": "movie",
-          "name": "Avengers: Doomsday World Premiere",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/359129601/s592/avengers-doomsday-world-premiere.jpg"
-        },
-        {
           "id": "tmdb:700391",
           "type": "movie",
           "name": "65: The End Is Only the Beginning",
           "year": 2023,
           "poster": "https://images.justwatch.com/poster/322333235/s592/65.jpg"
+        },
+        {
+          "id": "tmdb:1286185",
+          "type": "movie",
+          "name": "Prophecy of the Devil",
+          "year": 2025,
+          "poster": "https://images.justwatch.com/poster/348675554/s592/the-carpenters-son.jpg"
+        },
+        {
+          "id": "tmdb:1008409",
+          "type": "movie",
+          "name": "The Bikeriders",
+          "year": 2024,
+          "poster": "https://images.justwatch.com/poster/319476107/s592/the-bikeriders.jpg"
+        },
+        {
+          "id": "tmdb:1003596",
+          "type": "movie",
+          "name": "Avengers: Doomsday",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/359593619/s592/Avengers-The-Kang-Dynasty.jpg"
         }
       ]
     },
@@ -107,6 +107,13 @@
           "poster": "https://images.justwatch.com/poster/354587758/s592/Dead-Like-Me.jpg"
         },
         {
+          "id": "tmdb:224377",
+          "type": "series",
+          "name": "Harry Potter and the Philosopher's Stone",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/305443454/s592/untitled-harry-potter-series.jpg"
+        },
+        {
           "id": "tmdb:337372",
           "type": "series",
           "name": "Eshref Tek",
@@ -121,11 +128,11 @@
           "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
         },
         {
-          "id": "tmdb:153312",
+          "id": "tmdb:81299",
           "type": "series",
-          "name": "Tulsa King",
-          "year": 2022,
-          "poster": "https://images.justwatch.com/poster/337316136/s592/Tulsa-King.jpg"
+          "name": "Shadowlands",
+          "year": 2018,
+          "poster": "https://images.justwatch.com/poster/75572656/s592/shadowlands.jpg"
         },
         {
           "id": "tmdb:292741",
@@ -135,13 +142,6 @@
           "poster": "https://images.justwatch.com/poster/355257001/s592/lazarus.jpg"
         },
         {
-          "id": "tmdb:81299",
-          "type": "series",
-          "name": "Shadowlands",
-          "year": 2018,
-          "poster": "https://images.justwatch.com/poster/75572656/s592/shadowlands.jpg"
-        },
-        {
           "id": "tmdb:124364",
           "type": "series",
           "name": "From",
@@ -149,11 +149,11 @@
           "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
         },
         {
-          "id": "tmdb:224377",
+          "id": "tmdb:153312",
           "type": "series",
-          "name": "Harry Potter and the Philosopher's Stone",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/305443454/s592/untitled-harry-potter-series.jpg"
+          "name": "Tulsa King",
+          "year": 2022,
+          "poster": "https://images.justwatch.com/poster/337316136/s592/Tulsa-King.jpg"
         },
         {
           "id": "tmdb:57736",
@@ -163,11 +163,11 @@
           "poster": "https://images.justwatch.com/poster/207354829/s592/The-Musketeers.jpg"
         },
         {
-          "id": "tmdb:289729",
+          "id": "tmdb:70837",
           "type": "series",
-          "name": "Fremde Erde",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/359572934/s592/unaccustomed-earth.jpg"
+          "name": "Charité",
+          "year": 2017,
+          "poster": "https://images.justwatch.com/poster/240791773/s592/Charite.jpg"
         }
       ]
     }
@@ -177,32 +177,32 @@
     "adult": false
   },
   "_meta": {
-    "generatedAt": "2026-12-25T12:56:57.443Z",
+    "generatedAt": "2026-12-26T12:16:54.129Z",
     "source": "https://www.justwatch.com/de/streaming-charts",
     "country": "DE",
     "tmdbMovies": [
-      "tmdb:940009",
       "tmdb:1457866",
       "tmdb:771",
-      "tmdb:1127648",
+      "tmdb:940009",
       "tmdb:1087192",
-      "tmdb:1003596",
       "tmdb:1291595",
       "tmdb:5825",
-      "tmdb:1870711",
-      "tmdb:700391"
+      "tmdb:700391",
+      "tmdb:1286185",
+      "tmdb:1008409",
+      "tmdb:1003596"
     ],
     "tmdbShows": [
       "tmdb:2566",
+      "tmdb:224377",
       "tmdb:337372",
       "tmdb:296244",
-      "tmdb:153312",
-      "tmdb:292741",
       "tmdb:81299",
+      "tmdb:292741",
       "tmdb:124364",
-      "tmdb:224377",
+      "tmdb:153312",
       "tmdb:57736",
-      "tmdb:289729"
+      "tmdb:70837"
     ]
   }
 }

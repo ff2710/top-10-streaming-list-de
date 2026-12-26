@@ -1,13 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:940009",
-      "type": "movie",
-      "name": "Ray Gunn",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/359570103/s592/ray-gunn.jpg"
-    },
-    {
       "id": "tmdb:1457866",
       "type": "movie",
       "name": "The Further Mis-Adventures of Cliff Booth",
@@ -22,11 +15,11 @@
       "poster": "https://images.justwatch.com/poster/302244613/s592/Kevin-Allein-zu-Haus.jpg"
     },
     {
-      "id": "tmdb:1127648",
+      "id": "tmdb:940009",
       "type": "movie",
-      "name": "Bonjour Tristesse",
-      "year": 2025,
-      "poster": "https://images.justwatch.com/poster/332075341/s592/bonjour-tristesse-2025.jpg"
+      "name": "Ray Gunn",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/359570103/s592/ray-gunn.jpg"
     },
     {
       "id": "tmdb:1087192",
@@ -34,13 +27,6 @@
       "name": "Drachenzähmen leicht gemacht",
       "year": 2025,
       "poster": "https://images.justwatch.com/poster/333127969/s592/drachenzaehmen-leicht-gemacht-2025.jpg"
-    },
-    {
-      "id": "tmdb:1003596",
-      "type": "movie",
-      "name": "Avengers: Doomsday",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/359593619/s592/Avengers-The-Kang-Dynasty.jpg"
     },
     {
       "id": "tmdb:1291595",
@@ -57,18 +43,32 @@
       "poster": "https://images.justwatch.com/poster/131595692/s592/Schoene-Bescherung.jpg"
     },
     {
-      "id": "tmdb:1870711",
-      "type": "movie",
-      "name": "Avengers: Doomsday World Premiere",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/359129601/s592/avengers-doomsday-world-premiere.jpg"
-    },
-    {
       "id": "tmdb:700391",
       "type": "movie",
       "name": "65: The End Is Only the Beginning",
       "year": 2023,
       "poster": "https://images.justwatch.com/poster/322333235/s592/65.jpg"
+    },
+    {
+      "id": "tmdb:1286185",
+      "type": "movie",
+      "name": "Prophecy of the Devil",
+      "year": 2025,
+      "poster": "https://images.justwatch.com/poster/348675554/s592/the-carpenters-son.jpg"
+    },
+    {
+      "id": "tmdb:1008409",
+      "type": "movie",
+      "name": "The Bikeriders",
+      "year": 2024,
+      "poster": "https://images.justwatch.com/poster/319476107/s592/the-bikeriders.jpg"
+    },
+    {
+      "id": "tmdb:1003596",
+      "type": "movie",
+      "name": "Avengers: Doomsday",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/359593619/s592/Avengers-The-Kang-Dynasty.jpg"
     }
   ]
 }
