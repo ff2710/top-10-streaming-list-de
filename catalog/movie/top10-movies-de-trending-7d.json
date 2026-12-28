@@ -15,13 +15,6 @@
       "poster": "https://images.justwatch.com/poster/302244613/s592/Kevin-Allein-zu-Haus.jpg"
     },
     {
-      "id": "tmdb:940009",
-      "type": "movie",
-      "name": "Ray Gunn",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/359570103/s592/ray-gunn.jpg"
-    },
-    {
       "id": "tmdb:1087192",
       "type": "movie",
       "name": "Drachenzähmen leicht gemacht",
@@ -29,18 +22,18 @@
       "poster": "https://images.justwatch.com/poster/333127969/s592/drachenzaehmen-leicht-gemacht-2025.jpg"
     },
     {
-      "id": "tmdb:1291595",
+      "id": "tmdb:1339713",
       "type": "movie",
-      "name": "Insidious: Out of the Further",
+      "name": "Obsession – Du sollst mich lieben",
       "year": 2026,
-      "poster": "https://images.justwatch.com/poster/355225010/s592/insidious-6.jpg"
+      "poster": "https://images.justwatch.com/poster/346904016/s592/obsession-2026.jpg"
     },
     {
-      "id": "tmdb:5825",
+      "id": "tmdb:1283515",
       "type": "movie",
-      "name": "Schöne Bescherung",
-      "year": 1989,
-      "poster": "https://images.justwatch.com/poster/131595692/s592/Schoene-Bescherung.jpg"
+      "name": "Verity - Dunkle Geheimnisse",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/356319186/s592/verity.jpg"
     },
     {
       "id": "tmdb:700391",
@@ -50,13 +43,6 @@
       "poster": "https://images.justwatch.com/poster/322333235/s592/65.jpg"
     },
     {
-      "id": "tmdb:1286185",
-      "type": "movie",
-      "name": "Prophecy of the Devil",
-      "year": 2025,
-      "poster": "https://images.justwatch.com/poster/348675554/s592/the-carpenters-son.jpg"
-    },
-    {
       "id": "tmdb:1008409",
       "type": "movie",
       "name": "The Bikeriders",
@@ -64,11 +50,25 @@
       "poster": "https://images.justwatch.com/poster/319476107/s592/the-bikeriders.jpg"
     },
     {
-      "id": "tmdb:1003596",
+      "id": "tmdb:395992",
       "type": "movie",
-      "name": "Avengers: Doomsday",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/359593619/s592/Avengers-The-Kang-Dynasty.jpg"
+      "name": "Life",
+      "year": 2017,
+      "poster": "https://images.justwatch.com/poster/8537236/s592/Life-2017.jpg"
+    },
+    {
+      "id": "tmdb:562",
+      "type": "movie",
+      "name": "Stirb langsam",
+      "year": 1988,
+      "poster": "https://images.justwatch.com/poster/176814704/s592/Stirb-langsam.jpg"
+    },
+    {
+      "id": "tmdb:5825",
+      "type": "movie",
+      "name": "Schöne Bescherung",
+      "year": 1989,
+      "poster": "https://images.justwatch.com/poster/131595692/s592/Schoene-Bescherung.jpg"
     }
   ]
 }
