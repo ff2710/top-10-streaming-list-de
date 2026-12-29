@@ -8,25 +8,18 @@
       "poster": "https://images.justwatch.com/poster/358547364/s592/the-adventures-of-cliff-booth.jpg"
     },
     {
-      "id": "tmdb:771",
-      "type": "movie",
-      "name": "Kevin - Allein zu Haus",
-      "year": 1990,
-      "poster": "https://images.justwatch.com/poster/302244613/s592/Kevin-Allein-zu-Haus.jpg"
-    },
-    {
-      "id": "tmdb:1087192",
-      "type": "movie",
-      "name": "Drachenzähmen leicht gemacht",
-      "year": 2025,
-      "poster": "https://images.justwatch.com/poster/333127969/s592/drachenzaehmen-leicht-gemacht-2025.jpg"
-    },
-    {
       "id": "tmdb:1339713",
       "type": "movie",
       "name": "Obsession – Du sollst mich lieben",
       "year": 2026,
       "poster": "https://images.justwatch.com/poster/346904016/s592/obsession-2026.jpg"
+    },
+    {
+      "id": "tmdb:771",
+      "type": "movie",
+      "name": "Kevin - Allein zu Haus",
+      "year": 1990,
+      "poster": "https://images.justwatch.com/poster/302244613/s592/Kevin-Allein-zu-Haus.jpg"
     },
     {
       "id": "tmdb:1283515",
@@ -43,11 +36,11 @@
       "poster": "https://images.justwatch.com/poster/322333235/s592/65.jpg"
     },
     {
-      "id": "tmdb:1008409",
+      "id": "tmdb:507244",
       "type": "movie",
-      "name": "The Bikeriders",
-      "year": 2024,
-      "poster": "https://images.justwatch.com/poster/319476107/s592/the-bikeriders.jpg"
+      "name": "Afterburn",
+      "year": 2025,
+      "poster": "https://images.justwatch.com/poster/335727491/s592/afterburn.jpg"
     },
     {
       "id": "tmdb:395992",
@@ -57,6 +50,13 @@
       "poster": "https://images.justwatch.com/poster/8537236/s592/Life-2017.jpg"
     },
     {
+      "id": "tmdb:546724",
+      "type": "movie",
+      "name": "We Summon the Darkness",
+      "year": 2020,
+      "poster": "https://images.justwatch.com/poster/242184160/s592/We-Summon-the-Darkness.jpg"
+    },
+    {
       "id": "tmdb:562",
       "type": "movie",
       "name": "Stirb langsam",
@@ -64,11 +64,11 @@
       "poster": "https://images.justwatch.com/poster/176814704/s592/Stirb-langsam.jpg"
     },
     {
-      "id": "tmdb:5825",
+      "id": "tmdb:1275779",
       "type": "movie",
-      "name": "Schöne Bescherung",
-      "year": 1989,
-      "poster": "https://images.justwatch.com/poster/131595692/s592/Schoene-Bescherung.jpg"
+      "name": "Disclosure Day – Der Tag der Wahrheit",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/345883747/s592/the-dish.jpg"
     }
   ]
 }

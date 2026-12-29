@@ -29,18 +29,18 @@
       "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
     },
     {
+      "id": "tmdb:82596",
+      "type": "series",
+      "name": "Emily in Paris",
+      "year": 2020,
+      "poster": "https://images.justwatch.com/poster/340313716/s592/Emily-in-Paris.jpg"
+    },
+    {
       "id": "tmdb:57736",
       "type": "series",
       "name": "Die Musketiere",
       "year": 2014,
       "poster": "https://images.justwatch.com/poster/207354829/s592/The-Musketeers.jpg"
-    },
-    {
-      "id": "tmdb:292741",
-      "type": "series",
-      "name": "Nocturne",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/355257001/s592/lazarus.jpg"
     },
     {
       "id": "tmdb:124364",
@@ -50,11 +50,11 @@
       "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
     },
     {
-      "id": "tmdb:82596",
+      "id": "tmdb:292741",
       "type": "series",
-      "name": "Emily in Paris",
-      "year": 2020,
-      "poster": "https://images.justwatch.com/poster/340313716/s592/Emily-in-Paris.jpg"
+      "name": "Nocturne",
+      "year": 2026,
+      "poster": "https://images.justwatch.com/poster/355257001/s592/lazarus.jpg"
     },
     {
       "id": "tmdb:291485",
@@ -64,11 +64,11 @@
       "poster": "https://images.justwatch.com/poster/320437501/s592/outdoor-boys.jpg"
     },
     {
-      "id": "tmdb:70837",
+      "id": "tmdb:224021",
       "type": "series",
-      "name": "Charité",
-      "year": 2017,
-      "poster": "https://images.justwatch.com/poster/240791773/s592/Charite.jpg"
+      "name": "Die Åre-Morde",
+      "year": 2025,
+      "poster": "https://images.justwatch.com/poster/336035668/s592/the-are-murders.jpg"
     }
   ]
 }

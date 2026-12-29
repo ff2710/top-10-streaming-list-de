@@ -2,7 +2,7 @@
   "id": "de.justwatch.top10-7days",
   "version": "1.0.0",
   "name": "JustWatch Top 10 Trending DE (7 Days)",
-  "description": "Auto-generated 2026-12-28T15:23:31.426Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
+  "description": "Auto-generated 2026-12-29T14:25:15.526Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
   "logo": "https://www.justwatch.com/appassets/img/logo/JustWatch-logo-large.webp",
   "resources": [
     "catalog"
@@ -29,25 +29,18 @@
           "poster": "https://images.justwatch.com/poster/358547364/s592/the-adventures-of-cliff-booth.jpg"
         },
         {
-          "id": "tmdb:771",
-          "type": "movie",
-          "name": "Kevin - Allein zu Haus",
-          "year": 1990,
-          "poster": "https://images.justwatch.com/poster/302244613/s592/Kevin-Allein-zu-Haus.jpg"
-        },
-        {
-          "id": "tmdb:1087192",
-          "type": "movie",
-          "name": "Drachenzähmen leicht gemacht",
-          "year": 2025,
-          "poster": "https://images.justwatch.com/poster/333127969/s592/drachenzaehmen-leicht-gemacht-2025.jpg"
-        },
-        {
           "id": "tmdb:1339713",
           "type": "movie",
           "name": "Obsession – Du sollst mich lieben",
           "year": 2026,
           "poster": "https://images.justwatch.com/poster/346904016/s592/obsession-2026.jpg"
+        },
+        {
+          "id": "tmdb:771",
+          "type": "movie",
+          "name": "Kevin - Allein zu Haus",
+          "year": 1990,
+          "poster": "https://images.justwatch.com/poster/302244613/s592/Kevin-Allein-zu-Haus.jpg"
         },
         {
           "id": "tmdb:1283515",
@@ -64,11 +57,11 @@
           "poster": "https://images.justwatch.com/poster/322333235/s592/65.jpg"
         },
         {
-          "id": "tmdb:1008409",
+          "id": "tmdb:507244",
           "type": "movie",
-          "name": "The Bikeriders",
-          "year": 2024,
-          "poster": "https://images.justwatch.com/poster/319476107/s592/the-bikeriders.jpg"
+          "name": "Afterburn",
+          "year": 2025,
+          "poster": "https://images.justwatch.com/poster/335727491/s592/afterburn.jpg"
         },
         {
           "id": "tmdb:395992",
@@ -78,6 +71,13 @@
           "poster": "https://images.justwatch.com/poster/8537236/s592/Life-2017.jpg"
         },
         {
+          "id": "tmdb:546724",
+          "type": "movie",
+          "name": "We Summon the Darkness",
+          "year": 2020,
+          "poster": "https://images.justwatch.com/poster/242184160/s592/We-Summon-the-Darkness.jpg"
+        },
+        {
           "id": "tmdb:562",
           "type": "movie",
           "name": "Stirb langsam",
@@ -85,11 +85,11 @@
           "poster": "https://images.justwatch.com/poster/176814704/s592/Stirb-langsam.jpg"
         },
         {
-          "id": "tmdb:5825",
+          "id": "tmdb:1275779",
           "type": "movie",
-          "name": "Schöne Bescherung",
-          "year": 1989,
-          "poster": "https://images.justwatch.com/poster/131595692/s592/Schoene-Bescherung.jpg"
+          "name": "Disclosure Day – Der Tag der Wahrheit",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/345883747/s592/the-dish.jpg"
         }
       ]
     },
@@ -128,18 +128,18 @@
           "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
         },
         {
+          "id": "tmdb:82596",
+          "type": "series",
+          "name": "Emily in Paris",
+          "year": 2020,
+          "poster": "https://images.justwatch.com/poster/340313716/s592/Emily-in-Paris.jpg"
+        },
+        {
           "id": "tmdb:57736",
           "type": "series",
           "name": "Die Musketiere",
           "year": 2014,
           "poster": "https://images.justwatch.com/poster/207354829/s592/The-Musketeers.jpg"
-        },
-        {
-          "id": "tmdb:292741",
-          "type": "series",
-          "name": "Nocturne",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/355257001/s592/lazarus.jpg"
         },
         {
           "id": "tmdb:124364",
@@ -149,11 +149,11 @@
           "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
         },
         {
-          "id": "tmdb:82596",
+          "id": "tmdb:292741",
           "type": "series",
-          "name": "Emily in Paris",
-          "year": 2020,
-          "poster": "https://images.justwatch.com/poster/340313716/s592/Emily-in-Paris.jpg"
+          "name": "Nocturne",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/355257001/s592/lazarus.jpg"
         },
         {
           "id": "tmdb:291485",
@@ -163,11 +163,11 @@
           "poster": "https://images.justwatch.com/poster/320437501/s592/outdoor-boys.jpg"
         },
         {
-          "id": "tmdb:70837",
+          "id": "tmdb:224021",
           "type": "series",
-          "name": "Charité",
-          "year": 2017,
-          "poster": "https://images.justwatch.com/poster/240791773/s592/Charite.jpg"
+          "name": "Die Åre-Morde",
+          "year": 2025,
+          "poster": "https://images.justwatch.com/poster/336035668/s592/the-are-murders.jpg"
         }
       ]
     }
@@ -177,32 +177,32 @@
     "adult": false
   },
   "_meta": {
-    "generatedAt": "2026-12-28T15:23:31.426Z",
+    "generatedAt": "2026-12-29T14:25:15.526Z",
     "source": "https://www.justwatch.com/de/streaming-charts",
     "country": "DE",
     "tmdbMovies": [
       "tmdb:1457866",
-      "tmdb:771",
-      "tmdb:1087192",
       "tmdb:1339713",
+      "tmdb:771",
       "tmdb:1283515",
       "tmdb:700391",
-      "tmdb:1008409",
+      "tmdb:507244",
       "tmdb:395992",
+      "tmdb:546724",
       "tmdb:562",
-      "tmdb:5825"
+      "tmdb:1275779"
     ],
     "tmdbShows": [
       "tmdb:224377",
       "tmdb:2566",
       "tmdb:337372",
       "tmdb:296244",
-      "tmdb:57736",
-      "tmdb:292741",
-      "tmdb:124364",
       "tmdb:82596",
+      "tmdb:57736",
+      "tmdb:124364",
+      "tmdb:292741",
       "tmdb:291485",
-      "tmdb:70837"
+      "tmdb:224021"
     ]
   }
 }
