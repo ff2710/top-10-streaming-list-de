@@ -2,7 +2,7 @@
   "id": "de.justwatch.top10-7days",
   "version": "1.0.0",
   "name": "JustWatch Top 10 Trending DE (7 Days)",
-  "description": "Auto-generated 2026-12-29T14:25:15.526Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
+  "description": "Auto-generated 2026-12-30T13:32:27.935Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
   "logo": "https://www.justwatch.com/appassets/img/logo/JustWatch-logo-large.webp",
   "resources": [
     "catalog"
@@ -36,13 +36,6 @@
           "poster": "https://images.justwatch.com/poster/346904016/s592/obsession-2026.jpg"
         },
         {
-          "id": "tmdb:771",
-          "type": "movie",
-          "name": "Kevin - Allein zu Haus",
-          "year": 1990,
-          "poster": "https://images.justwatch.com/poster/302244613/s592/Kevin-Allein-zu-Haus.jpg"
-        },
-        {
           "id": "tmdb:1283515",
           "type": "movie",
           "name": "Verity - Dunkle Geheimnisse",
@@ -50,11 +43,11 @@
           "poster": "https://images.justwatch.com/poster/356319186/s592/verity.jpg"
         },
         {
-          "id": "tmdb:700391",
+          "id": "tmdb:771",
           "type": "movie",
-          "name": "65: The End Is Only the Beginning",
-          "year": 2023,
-          "poster": "https://images.justwatch.com/poster/322333235/s592/65.jpg"
+          "name": "Kevin - Allein zu Haus",
+          "year": 1990,
+          "poster": "https://images.justwatch.com/poster/302244613/s592/Kevin-Allein-zu-Haus.jpg"
         },
         {
           "id": "tmdb:507244",
@@ -64,32 +57,39 @@
           "poster": "https://images.justwatch.com/poster/335727491/s592/afterburn.jpg"
         },
         {
-          "id": "tmdb:395992",
-          "type": "movie",
-          "name": "Life",
-          "year": 2017,
-          "poster": "https://images.justwatch.com/poster/8537236/s592/Life-2017.jpg"
-        },
-        {
-          "id": "tmdb:546724",
-          "type": "movie",
-          "name": "We Summon the Darkness",
-          "year": 2020,
-          "poster": "https://images.justwatch.com/poster/242184160/s592/We-Summon-the-Darkness.jpg"
-        },
-        {
-          "id": "tmdb:562",
-          "type": "movie",
-          "name": "Stirb langsam",
-          "year": 1988,
-          "poster": "https://images.justwatch.com/poster/176814704/s592/Stirb-langsam.jpg"
-        },
-        {
           "id": "tmdb:1275779",
           "type": "movie",
           "name": "Disclosure Day – Der Tag der Wahrheit",
           "year": 2026,
           "poster": "https://images.justwatch.com/poster/345883747/s592/the-dish.jpg"
+        },
+        {
+          "id": "tmdb:891621",
+          "type": "movie",
+          "name": "Wild Horse Nine",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/356514753/s592/wild-horse-nine.jpg"
+        },
+        {
+          "id": "tmdb:1368337",
+          "type": "movie",
+          "name": "Die Odyssee",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
+        },
+        {
+          "id": "tmdb:1765072",
+          "type": "movie",
+          "name": "You Can See Everything",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/358271845/s592/you-can-see-everything.jpg"
+        },
+        {
+          "id": "tmdb:1248832",
+          "type": "movie",
+          "name": "Digger",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/355090877/s592/digger-2026.jpg"
         }
       ]
     },
@@ -114,20 +114,6 @@
           "poster": "https://images.justwatch.com/poster/354587758/s592/Dead-Like-Me.jpg"
         },
         {
-          "id": "tmdb:337372",
-          "type": "series",
-          "name": "Eshref Tek",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/358337929/s592/eshref-tek.jpg"
-        },
-        {
-          "id": "tmdb:296244",
-          "type": "series",
-          "name": "Frisco King",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
-        },
-        {
           "id": "tmdb:82596",
           "type": "series",
           "name": "Emily in Paris",
@@ -140,6 +126,27 @@
           "name": "Die Musketiere",
           "year": 2014,
           "poster": "https://images.justwatch.com/poster/207354829/s592/The-Musketeers.jpg"
+        },
+        {
+          "id": "tmdb:296244",
+          "type": "series",
+          "name": "Frisco King",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
+        },
+        {
+          "id": "tmdb:224021",
+          "type": "series",
+          "name": "Die Åre-Morde",
+          "year": 2025,
+          "poster": "https://images.justwatch.com/poster/336035668/s592/the-are-murders.jpg"
+        },
+        {
+          "id": "tmdb:60948",
+          "type": "series",
+          "name": "12 Monkeys",
+          "year": 2015,
+          "poster": "https://images.justwatch.com/poster/177845949/s592/12-Monkeys.jpg"
         },
         {
           "id": "tmdb:124364",
@@ -161,13 +168,6 @@
           "name": "Outdoor Boys",
           "year": 2015,
           "poster": "https://images.justwatch.com/poster/320437501/s592/outdoor-boys.jpg"
-        },
-        {
-          "id": "tmdb:224021",
-          "type": "series",
-          "name": "Die Åre-Morde",
-          "year": 2025,
-          "poster": "https://images.justwatch.com/poster/336035668/s592/the-are-murders.jpg"
         }
       ]
     }
@@ -177,32 +177,32 @@
     "adult": false
   },
   "_meta": {
-    "generatedAt": "2026-12-29T14:25:15.526Z",
+    "generatedAt": "2026-12-30T13:32:27.935Z",
     "source": "https://www.justwatch.com/de/streaming-charts",
     "country": "DE",
     "tmdbMovies": [
       "tmdb:1457866",
       "tmdb:1339713",
-      "tmdb:771",
       "tmdb:1283515",
-      "tmdb:700391",
+      "tmdb:771",
       "tmdb:507244",
-      "tmdb:395992",
-      "tmdb:546724",
-      "tmdb:562",
-      "tmdb:1275779"
+      "tmdb:1275779",
+      "tmdb:891621",
+      "tmdb:1368337",
+      "tmdb:1765072",
+      "tmdb:1248832"
     ],
     "tmdbShows": [
       "tmdb:224377",
       "tmdb:2566",
-      "tmdb:337372",
-      "tmdb:296244",
       "tmdb:82596",
       "tmdb:57736",
+      "tmdb:296244",
+      "tmdb:224021",
+      "tmdb:60948",
       "tmdb:124364",
       "tmdb:292741",
-      "tmdb:291485",
-      "tmdb:224021"
+      "tmdb:291485"
     ]
   }
 }
