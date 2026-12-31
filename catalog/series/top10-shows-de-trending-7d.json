@@ -22,20 +22,6 @@
       "poster": "https://images.justwatch.com/poster/340313716/s592/Emily-in-Paris.jpg"
     },
     {
-      "id": "tmdb:57736",
-      "type": "series",
-      "name": "Die Musketiere",
-      "year": 2014,
-      "poster": "https://images.justwatch.com/poster/207354829/s592/The-Musketeers.jpg"
-    },
-    {
-      "id": "tmdb:296244",
-      "type": "series",
-      "name": "Frisco King",
-      "year": 2026,
-      "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
-    },
-    {
       "id": "tmdb:224021",
       "type": "series",
       "name": "Die Åre-Morde",
@@ -57,18 +43,32 @@
       "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
     },
     {
-      "id": "tmdb:292741",
+      "id": "tmdb:296244",
       "type": "series",
-      "name": "Nocturne",
+      "name": "Frisco King",
       "year": 2026,
-      "poster": "https://images.justwatch.com/poster/355257001/s592/lazarus.jpg"
+      "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
     },
     {
-      "id": "tmdb:291485",
+      "id": "tmdb:273247",
       "type": "series",
-      "name": "Outdoor Boys",
-      "year": 2015,
-      "poster": "https://images.justwatch.com/poster/320437501/s592/outdoor-boys.jpg"
+      "name": "The Lowdown",
+      "year": 2025,
+      "poster": "https://images.justwatch.com/poster/340876158/s592/the-sensitive-kind.jpg"
+    },
+    {
+      "id": "tmdb:287977",
+      "type": "series",
+      "name": "Belphegor",
+      "year": 2025,
+      "poster": "https://images.justwatch.com/poster/340307401/s592/belphegor.jpg"
+    },
+    {
+      "id": "tmdb:107113",
+      "type": "series",
+      "name": "Only Murders in the Building",
+      "year": 2021,
+      "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
     }
   ]
 }

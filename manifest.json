@@ -2,7 +2,7 @@
   "id": "de.justwatch.top10-7days",
   "version": "1.0.0",
   "name": "JustWatch Top 10 Trending DE (7 Days)",
-  "description": "Auto-generated 2026-12-30T13:32:27.935Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
+  "description": "Auto-generated 2026-12-31T13:47:18.565Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
   "logo": "https://www.justwatch.com/appassets/img/logo/JustWatch-logo-large.webp",
   "resources": [
     "catalog"
@@ -36,20 +36,6 @@
           "poster": "https://images.justwatch.com/poster/346904016/s592/obsession-2026.jpg"
         },
         {
-          "id": "tmdb:1283515",
-          "type": "movie",
-          "name": "Verity - Dunkle Geheimnisse",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/356319186/s592/verity.jpg"
-        },
-        {
-          "id": "tmdb:771",
-          "type": "movie",
-          "name": "Kevin - Allein zu Haus",
-          "year": 1990,
-          "poster": "https://images.justwatch.com/poster/302244613/s592/Kevin-Allein-zu-Haus.jpg"
-        },
-        {
           "id": "tmdb:507244",
           "type": "movie",
           "name": "Afterburn",
@@ -64,11 +50,18 @@
           "poster": "https://images.justwatch.com/poster/345883747/s592/the-dish.jpg"
         },
         {
-          "id": "tmdb:891621",
+          "id": "tmdb:1283515",
           "type": "movie",
-          "name": "Wild Horse Nine",
+          "name": "Verity - Dunkle Geheimnisse",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/356514753/s592/wild-horse-nine.jpg"
+          "poster": "https://images.justwatch.com/poster/356319186/s592/verity.jpg"
+        },
+        {
+          "id": "tmdb:1765072",
+          "type": "movie",
+          "name": "You Can See Everything",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/358271845/s592/you-can-see-everything.jpg"
         },
         {
           "id": "tmdb:1368337",
@@ -78,11 +71,18 @@
           "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
         },
         {
-          "id": "tmdb:1765072",
+          "id": "tmdb:891621",
           "type": "movie",
-          "name": "You Can See Everything",
+          "name": "Wild Horse Nine",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/358271845/s592/you-can-see-everything.jpg"
+          "poster": "https://images.justwatch.com/poster/356514753/s592/wild-horse-nine.jpg"
+        },
+        {
+          "id": "tmdb:771",
+          "type": "movie",
+          "name": "Kevin - Allein zu Haus",
+          "year": 1990,
+          "poster": "https://images.justwatch.com/poster/302244613/s592/Kevin-Allein-zu-Haus.jpg"
         },
         {
           "id": "tmdb:1248832",
@@ -121,20 +121,6 @@
           "poster": "https://images.justwatch.com/poster/340313716/s592/Emily-in-Paris.jpg"
         },
         {
-          "id": "tmdb:57736",
-          "type": "series",
-          "name": "Die Musketiere",
-          "year": 2014,
-          "poster": "https://images.justwatch.com/poster/207354829/s592/The-Musketeers.jpg"
-        },
-        {
-          "id": "tmdb:296244",
-          "type": "series",
-          "name": "Frisco King",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
-        },
-        {
           "id": "tmdb:224021",
           "type": "series",
           "name": "Die Åre-Morde",
@@ -156,18 +142,32 @@
           "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
         },
         {
-          "id": "tmdb:292741",
+          "id": "tmdb:296244",
           "type": "series",
-          "name": "Nocturne",
+          "name": "Frisco King",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/355257001/s592/lazarus.jpg"
+          "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
         },
         {
-          "id": "tmdb:291485",
+          "id": "tmdb:273247",
           "type": "series",
-          "name": "Outdoor Boys",
-          "year": 2015,
-          "poster": "https://images.justwatch.com/poster/320437501/s592/outdoor-boys.jpg"
+          "name": "The Lowdown",
+          "year": 2025,
+          "poster": "https://images.justwatch.com/poster/340876158/s592/the-sensitive-kind.jpg"
+        },
+        {
+          "id": "tmdb:287977",
+          "type": "series",
+          "name": "Belphegor",
+          "year": 2025,
+          "poster": "https://images.justwatch.com/poster/340307401/s592/belphegor.jpg"
+        },
+        {
+          "id": "tmdb:107113",
+          "type": "series",
+          "name": "Only Murders in the Building",
+          "year": 2021,
+          "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
         }
       ]
     }
@@ -177,32 +177,32 @@
     "adult": false
   },
   "_meta": {
-    "generatedAt": "2026-12-30T13:32:27.935Z",
+    "generatedAt": "2026-12-31T13:47:18.565Z",
     "source": "https://www.justwatch.com/de/streaming-charts",
     "country": "DE",
     "tmdbMovies": [
       "tmdb:1457866",
       "tmdb:1339713",
-      "tmdb:1283515",
-      "tmdb:771",
       "tmdb:507244",
       "tmdb:1275779",
-      "tmdb:891621",
-      "tmdb:1368337",
+      "tmdb:1283515",
       "tmdb:1765072",
+      "tmdb:1368337",
+      "tmdb:891621",
+      "tmdb:771",
       "tmdb:1248832"
     ],
     "tmdbShows": [
       "tmdb:224377",
       "tmdb:2566",
       "tmdb:82596",
-      "tmdb:57736",
-      "tmdb:296244",
       "tmdb:224021",
       "tmdb:60948",
       "tmdb:124364",
-      "tmdb:292741",
-      "tmdb:291485"
+      "tmdb:296244",
+      "tmdb:273247",
+      "tmdb:287977",
+      "tmdb:107113"
     ]
   }
 }
