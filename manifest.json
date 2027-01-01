@@ -2,7 +2,7 @@
   "id": "de.justwatch.top10-7days",
   "version": "1.0.0",
   "name": "JustWatch Top 10 Trending DE (7 Days)",
-  "description": "Auto-generated 2026-12-31T13:47:18.565Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
+  "description": "Auto-generated 2027-01-01T14:22:23.443Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
   "logo": "https://www.justwatch.com/appassets/img/logo/JustWatch-logo-large.webp",
   "resources": [
     "catalog"
@@ -22,18 +22,18 @@
       "extra": [],
       "items": [
         {
-          "id": "tmdb:1457866",
-          "type": "movie",
-          "name": "The Further Mis-Adventures of Cliff Booth",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/358547364/s592/the-adventures-of-cliff-booth.jpg"
-        },
-        {
           "id": "tmdb:1339713",
           "type": "movie",
           "name": "Obsession – Du sollst mich lieben",
           "year": 2026,
           "poster": "https://images.justwatch.com/poster/346904016/s592/obsession-2026.jpg"
+        },
+        {
+          "id": "tmdb:1457866",
+          "type": "movie",
+          "name": "The Further Mis-Adventures of Cliff Booth",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/358547364/s592/the-adventures-of-cliff-booth.jpg"
         },
         {
           "id": "tmdb:507244",
@@ -43,18 +43,11 @@
           "poster": "https://images.justwatch.com/poster/335727491/s592/afterburn.jpg"
         },
         {
-          "id": "tmdb:1275779",
+          "id": "tmdb:1368337",
           "type": "movie",
-          "name": "Disclosure Day – Der Tag der Wahrheit",
+          "name": "Die Odyssee",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/345883747/s592/the-dish.jpg"
-        },
-        {
-          "id": "tmdb:1283515",
-          "type": "movie",
-          "name": "Verity - Dunkle Geheimnisse",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/356319186/s592/verity.jpg"
+          "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
         },
         {
           "id": "tmdb:1765072",
@@ -64,11 +57,11 @@
           "poster": "https://images.justwatch.com/poster/358271845/s592/you-can-see-everything.jpg"
         },
         {
-          "id": "tmdb:1368337",
+          "id": "tmdb:1275779",
           "type": "movie",
-          "name": "Die Odyssee",
+          "name": "Disclosure Day – Der Tag der Wahrheit",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
+          "poster": "https://images.justwatch.com/poster/345883747/s592/the-dish.jpg"
         },
         {
           "id": "tmdb:891621",
@@ -78,11 +71,11 @@
           "poster": "https://images.justwatch.com/poster/356514753/s592/wild-horse-nine.jpg"
         },
         {
-          "id": "tmdb:771",
+          "id": "tmdb:241842",
           "type": "movie",
-          "name": "Kevin - Allein zu Haus",
-          "year": 1990,
-          "poster": "https://images.justwatch.com/poster/302244613/s592/Kevin-Allein-zu-Haus.jpg"
+          "name": "Dead Snow - Red vs. Dead",
+          "year": 2014,
+          "poster": "https://images.justwatch.com/poster/336812721/s592/Dead-Snow-Red-vs-Dead.jpg"
         },
         {
           "id": "tmdb:1248832",
@@ -90,6 +83,13 @@
           "name": "Digger",
           "year": 2026,
           "poster": "https://images.justwatch.com/poster/355090877/s592/digger-2026.jpg"
+        },
+        {
+          "id": "tmdb:1437396",
+          "type": "movie",
+          "name": "Your Mother Your Mother Your Mother",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/359472145/s592/your-mother-your-mother-your-mother.jpg"
         }
       ]
     },
@@ -104,7 +104,7 @@
           "type": "series",
           "name": "Harry Potter",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/305443454/s592/untitled-harry-potter-series.jpg"
+          "poster": "https://images.justwatch.com/poster/360057397/s592/untitled-harry-potter-series.jpg"
         },
         {
           "id": "tmdb:2566",
@@ -112,13 +112,6 @@
           "name": "Dead Like Me - So gut wie tot",
           "year": 2003,
           "poster": "https://images.justwatch.com/poster/354587758/s592/Dead-Like-Me.jpg"
-        },
-        {
-          "id": "tmdb:82596",
-          "type": "series",
-          "name": "Emily in Paris",
-          "year": 2020,
-          "poster": "https://images.justwatch.com/poster/340313716/s592/Emily-in-Paris.jpg"
         },
         {
           "id": "tmdb:224021",
@@ -142,11 +135,18 @@
           "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
         },
         {
-          "id": "tmdb:296244",
+          "id": "tmdb:82596",
           "type": "series",
-          "name": "Frisco King",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
+          "name": "Emily in Paris",
+          "year": 2020,
+          "poster": "https://images.justwatch.com/poster/340313716/s592/Emily-in-Paris.jpg"
+        },
+        {
+          "id": "tmdb:57736",
+          "type": "series",
+          "name": "Die Musketiere",
+          "year": 2014,
+          "poster": "https://images.justwatch.com/poster/207354829/s592/The-Musketeers.jpg"
         },
         {
           "id": "tmdb:273247",
@@ -156,18 +156,18 @@
           "poster": "https://images.justwatch.com/poster/340876158/s592/the-sensitive-kind.jpg"
         },
         {
+          "id": "tmdb:296244",
+          "type": "series",
+          "name": "Frisco King",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
+        },
+        {
           "id": "tmdb:287977",
           "type": "series",
           "name": "Belphegor",
           "year": 2025,
           "poster": "https://images.justwatch.com/poster/340307401/s592/belphegor.jpg"
-        },
-        {
-          "id": "tmdb:107113",
-          "type": "series",
-          "name": "Only Murders in the Building",
-          "year": 2021,
-          "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
         }
       ]
     }
@@ -177,32 +177,32 @@
     "adult": false
   },
   "_meta": {
-    "generatedAt": "2026-12-31T13:47:18.565Z",
+    "generatedAt": "2027-01-01T14:22:23.443Z",
     "source": "https://www.justwatch.com/de/streaming-charts",
     "country": "DE",
     "tmdbMovies": [
-      "tmdb:1457866",
       "tmdb:1339713",
+      "tmdb:1457866",
       "tmdb:507244",
-      "tmdb:1275779",
-      "tmdb:1283515",
-      "tmdb:1765072",
       "tmdb:1368337",
+      "tmdb:1765072",
+      "tmdb:1275779",
       "tmdb:891621",
-      "tmdb:771",
-      "tmdb:1248832"
+      "tmdb:241842",
+      "tmdb:1248832",
+      "tmdb:1437396"
     ],
     "tmdbShows": [
       "tmdb:224377",
       "tmdb:2566",
-      "tmdb:82596",
       "tmdb:224021",
       "tmdb:60948",
       "tmdb:124364",
-      "tmdb:296244",
+      "tmdb:82596",
+      "tmdb:57736",
       "tmdb:273247",
-      "tmdb:287977",
-      "tmdb:107113"
+      "tmdb:296244",
+      "tmdb:287977"
     ]
   }
 }
