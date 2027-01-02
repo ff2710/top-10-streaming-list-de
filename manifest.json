@@ -2,7 +2,7 @@
   "id": "de.justwatch.top10-7days",
   "version": "1.0.0",
   "name": "JustWatch Top 10 Trending DE (7 Days)",
-  "description": "Auto-generated 2027-01-01T14:22:23.443Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
+  "description": "Auto-generated 2027-01-02T12:54:34.256Z. Top 10 Trending Movies & Shows in Germany – last 7 days.",
   "logo": "https://www.justwatch.com/appassets/img/logo/JustWatch-logo-large.webp",
   "resources": [
     "catalog"
@@ -43,13 +43,6 @@
           "poster": "https://images.justwatch.com/poster/335727491/s592/afterburn.jpg"
         },
         {
-          "id": "tmdb:1368337",
-          "type": "movie",
-          "name": "Die Odyssee",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
-        },
-        {
           "id": "tmdb:1765072",
           "type": "movie",
           "name": "You Can See Everything",
@@ -57,18 +50,18 @@
           "poster": "https://images.justwatch.com/poster/358271845/s592/you-can-see-everything.jpg"
         },
         {
-          "id": "tmdb:1275779",
+          "id": "tmdb:1368337",
           "type": "movie",
-          "name": "Disclosure Day – Der Tag der Wahrheit",
+          "name": "Die Odyssee",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/345883747/s592/the-dish.jpg"
+          "poster": "https://images.justwatch.com/poster/347235406/s592/the-odyssey-2026.jpg"
         },
         {
-          "id": "tmdb:891621",
+          "id": "tmdb:1437396",
           "type": "movie",
-          "name": "Wild Horse Nine",
+          "name": "Your Mother Your Mother Your Mother",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/356514753/s592/wild-horse-nine.jpg"
+          "poster": "https://images.justwatch.com/poster/359472145/s592/your-mother-your-mother-your-mother.jpg"
         },
         {
           "id": "tmdb:241842",
@@ -85,11 +78,18 @@
           "poster": "https://images.justwatch.com/poster/355090877/s592/digger-2026.jpg"
         },
         {
-          "id": "tmdb:1437396",
+          "id": "tmdb:891621",
           "type": "movie",
-          "name": "Your Mother Your Mother Your Mother",
+          "name": "Wild Horse Nine",
           "year": 2026,
-          "poster": "https://images.justwatch.com/poster/359472145/s592/your-mother-your-mother-your-mother.jpg"
+          "poster": "https://images.justwatch.com/poster/356514753/s592/wild-horse-nine.jpg"
+        },
+        {
+          "id": "tmdb:1623160",
+          "type": "movie",
+          "name": "Im Namen der Anderen",
+          "year": 2026,
+          "poster": "https://images.justwatch.com/poster/359186133/s592/proxies.jpg"
         }
       ]
     },
@@ -135,20 +135,6 @@
           "poster": "https://images.justwatch.com/poster/321587621/s592/From.jpg"
         },
         {
-          "id": "tmdb:82596",
-          "type": "series",
-          "name": "Emily in Paris",
-          "year": 2020,
-          "poster": "https://images.justwatch.com/poster/340313716/s592/Emily-in-Paris.jpg"
-        },
-        {
-          "id": "tmdb:57736",
-          "type": "series",
-          "name": "Die Musketiere",
-          "year": 2014,
-          "poster": "https://images.justwatch.com/poster/207354829/s592/The-Musketeers.jpg"
-        },
-        {
           "id": "tmdb:273247",
           "type": "series",
           "name": "The Lowdown",
@@ -156,18 +142,32 @@
           "poster": "https://images.justwatch.com/poster/340876158/s592/the-sensitive-kind.jpg"
         },
         {
-          "id": "tmdb:296244",
+          "id": "tmdb:259909",
           "type": "series",
-          "name": "Frisco King",
-          "year": 2026,
-          "poster": "https://images.justwatch.com/poster/356301718/s592/frisco-king.jpg"
+          "name": "Dexter: Wiedererwachen",
+          "year": 2025,
+          "poster": "https://images.justwatch.com/poster/356418646/s592/dexter-resurrection.jpg"
         },
         {
-          "id": "tmdb:287977",
+          "id": "tmdb:82596",
           "type": "series",
-          "name": "Belphegor",
-          "year": 2025,
-          "poster": "https://images.justwatch.com/poster/340307401/s592/belphegor.jpg"
+          "name": "Emily in Paris",
+          "year": 2020,
+          "poster": "https://images.justwatch.com/poster/340313716/s592/Emily-in-Paris.jpg"
+        },
+        {
+          "id": "tmdb:249037",
+          "type": "series",
+          "name": "The Twin",
+          "year": 2027,
+          "poster": "https://images.justwatch.com/poster/359518058/s592/the-undertow.jpg"
+        },
+        {
+          "id": "tmdb:107113",
+          "type": "series",
+          "name": "Only Murders in the Building",
+          "year": 2021,
+          "poster": "https://images.justwatch.com/poster/358081280/s592/Only-Murders-in-the-Building.jpg"
         }
       ]
     }
@@ -177,20 +177,20 @@
     "adult": false
   },
   "_meta": {
-    "generatedAt": "2027-01-01T14:22:23.443Z",
+    "generatedAt": "2027-01-02T12:54:34.256Z",
     "source": "https://www.justwatch.com/de/streaming-charts",
     "country": "DE",
     "tmdbMovies": [
       "tmdb:1339713",
       "tmdb:1457866",
       "tmdb:507244",
-      "tmdb:1368337",
       "tmdb:1765072",
-      "tmdb:1275779",
-      "tmdb:891621",
+      "tmdb:1368337",
+      "tmdb:1437396",
       "tmdb:241842",
       "tmdb:1248832",
-      "tmdb:1437396"
+      "tmdb:891621",
+      "tmdb:1623160"
     ],
     "tmdbShows": [
       "tmdb:224377",
@@ -198,11 +198,11 @@
       "tmdb:224021",
       "tmdb:60948",
       "tmdb:124364",
-      "tmdb:82596",
-      "tmdb:57736",
       "tmdb:273247",
-      "tmdb:296244",
-      "tmdb:287977"
+      "tmdb:259909",
+      "tmdb:82596",
+      "tmdb:249037",
+      "tmdb:107113"
     ]
   }
 }
